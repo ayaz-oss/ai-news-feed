@@ -1,53 +1,37 @@
 {
-  "generatedAt": "2026-11-27T16:54:39.693Z",
+  "generatedAt": "2026-11-28T15:46:10.815Z",
   "items": [
     {
-      "title": "US Air Force's cloud computing platform hacked",
-      "link": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
+      "title": "Claude Code sabotage: preliminary benchmarking",
+      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163 Comments URL: https://news.ycombinator.com/item?id=50666375 Points: 167 # Comments: 93",
-      "date": "2026-11-27T12:54:11.000Z"
+      "blurb": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 310 # Comments: 105",
+      "date": "2026-11-28T10:37:40.000Z"
     },
     {
-      "title": "Claude sabotaging ML research tasks?",
-      "link": "https://twitter.com/RealAstropulse/status/2126119408997466389",
+      "title": "datasette-charts 0.4a0",
+      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p> <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of ",
+      "date": "2026-11-27T23:57:17.000Z"
+    },
+    {
+      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://twitter.com/RealAstropulse/status/2126119408997466389 Comments URL: https://news.ycombinator.com/item?id=50664325 Points: 240 # Comments: 139",
-      "date": "2026-11-27T08:28:08.000Z"
+      "blurb": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 507 # Comments: 179",
+      "date": "2026-11-27T23:06:29.000Z"
     },
     {
-      "title": "The group chat where your AI talks behind your back",
-      "link": "https://construct22.com/",
-      "source": "Hacker News",
+      "title": "datasette-mcp 0.4",
+      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "Article URL: https://construct22.com/ Comments URL: https://news.ycombinator.com/item?id=50663595 Points: 539 # Comments: 238",
-      "date": "2026-11-27T06:44:34.000Z"
-    },
-    {
-      "title": "AI made self-hosting fun again",
-      "link": "https://janlukas.blog/posts/ai-self-hosting",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://janlukas.blog/posts/ai-self-hosting Comments URL: https://news.ycombinator.com/item?id=50660180 Points: 946 # Comments: 457",
-      "date": "2026-11-26T21:47:45.000Z"
-    },
-    {
-      "title": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email",
-      "link": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://techstackups.com/articles/google-workspace-ai-agents-mcp/ Comments URL: https://news.ycombinator.com/item?id=50653477 Points: 391 # Comments: 320",
-      "date": "2026-11-26T09:44:23.000Z"
-    },
-    {
-      "title": "Why Districts Should Introduce AI to Teachers and Staff Before Students",
-      "link": "https://edtechmagazine.com/k12/article/2026/11/why-districts-should-introduce-ai-teachers-and-staff-students",
-      "source": "EdTech K-12",
-      "tag": "education",
-      "blurb": "At the Sweet Home Central School District, outside Buffalo, N.Y., laying out a single after-school bus run used to take the transportation office about six hours, and a student who wanted a seat had to sign up two weeks ahead. Then the district built its own artificial intelligence routing tool. “We’ve reduced it into minutes,” Superintendent Mike Ginestre told Education Week in a recent interview",
-      "date": "2026-11-24T17:09:54.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-mcp/releases/tag/0.4\">datasette-mcp 0.4</a></p> <p>Fixed for compatibility with <a href=\"https://docs.datasette.io/en/latest/changelog.html#a44-2026-11-22\">Datasette 1.0a44</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/model-context-protocol\">model-context-protocol</a>, <a href=\"https://simonwillison.net/tags/",
+      "date": "2026-11-27T00:26:17.000Z"
     }
   ]
 }
