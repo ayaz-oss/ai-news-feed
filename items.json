@@ -1,37 +1,61 @@
 {
-  "generatedAt": "2026-11-28T15:46:10.815Z",
+  "generatedAt": "2026-11-29T15:47:36.410Z",
   "items": [
     {
-      "title": "Claude Code sabotage: preliminary benchmarking",
-      "link": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+      "title": "Google account banned due to Gemini usage",
+      "link": "https://twitter.com/complex_maths/status/2126864616538165581",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://xinyadu.github.io/blog/claude-code-sabotage.html Comments URL: https://news.ycombinator.com/item?id=50676390 Points: 310 # Comments: 105",
-      "date": "2026-11-28T10:37:40.000Z"
+      "blurb": "Article URL: https://twitter.com/complex_maths/status/2126864616538165581 Comments URL: https://news.ycombinator.com/item?id=50687973 Points: 219 # Comments: 131",
+      "date": "2026-11-29T14:01:07.000Z"
     },
     {
-      "title": "datasette-charts 0.4a0",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-charts/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts/releases/tag/0.4a0\">datasette-charts 0.4a0</a></p> <p>The new datasette-charts plugin has its own plugin hook to allow other plugins to define new chart types, but I hadn't actually used it for anything yet. I had Claude Opus 5.5 build an experimental plugins just to try out the hook and it came up with a bunch of ",
-      "date": "2026-11-27T23:57:17.000Z"
-    },
-    {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
+      "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+      "link": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://research.google/blog/supercharging-transformer-residual-connections/ Comments URL: https://news.ycombinator.com/item?id=50672565 Points: 507 # Comments: 179",
-      "date": "2026-11-27T23:06:29.000Z"
+      "blurb": "Article URL: https://github.com/google-antigravity/antigravity-cli/issues/1890 Comments URL: https://news.ycombinator.com/item?id=50686688 Points: 324 # Comments: 151",
+      "date": "2026-11-29T10:46:31.000Z"
     },
     {
-      "title": "datasette-mcp 0.4",
-      "link": "https://simonwillison.net/2026/Nov/27/datasette-mcp/",
+      "title": "'Enormous fear': Scientist shares arrest by ICE despite pristine paper trail",
+      "link": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail Comments URL: https://news.ycombinator.com/item?id=50686093 Points: 341 # Comments: 283",
+      "date": "2026-11-29T08:41:43.000Z"
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing Comments URL: https://news.ycombinator.com/item?id=50681509 Points: 516 # Comments: 277",
+      "date": "2026-11-28T20:07:37.000Z"
+    },
+    {
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "link": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-mcp/releases/tag/0.4\">datasette-mcp 0.4</a></p> <p>Fixed for compatibility with <a href=\"https://docs.datasette.io/en/latest/changelog.html#a44-2026-11-22\">Datasette 1.0a44</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/model-context-protocol\">model-context-protocol</a>, <a href=\"https://simonwillison.net/tags/",
-      "date": "2026-11-27T00:26:17.000Z"
+      "blurb": "<p>An interesting trend in frontier LLMs released in the second half of 2026 is that they tend to be much better at visual reasoning and creative \"design\" than their predecessors. If you ask these text-output models to create a 2D image (or a 3D model, as <a href=\"https://simonwillison.net/2026/Nov/24/llm-inflection-points/#3d-modeling-and-game-development-in-september-october\">discussed here prev",
+      "date": "2026-11-28T17:45:40.000Z"
+    },
+    {
+      "title": "Silently degrading the model's capabilities is sabotage",
+      "link": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://twitter.com/TimSweeneyEpic/status/2126682647862862063 Comments URL: https://news.ycombinator.com/item?id=50678901 Points: 947 # Comments: 369",
+      "date": "2026-11-28T15:55:54.000Z"
+    },
+    {
+      "title": "datasette-charts-pie 0.1a0",
+      "link": "https://simonwillison.net/2026/Nov/28/datasette-charts-pie/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-charts-pie/releases/tag/0.1a0\">datasette-charts-pie 0.1a0</a></p> <p>I don't like pie charts or donut charts, so I left them out of <a href=\"https://charts.datasette.io\">datasette-charts</a> - but then I needed to build a plugin to exercise the ability to add new chart types... and here we are!</p> <div style=\"display: gr",
+      "date": "2026-11-28T06:28:23.000Z"
     }
   ]
 }
