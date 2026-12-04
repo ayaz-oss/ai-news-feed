@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-03T08:02:49.019Z",
+  "generatedAt": "2026-12-04T15:14:13.719Z",
   "items": [
     {
-      "title": "Quoting Matthew Prince",
-      "link": "https://simonwillison.net/2026/Dec/3/matthew-prince/",
+      "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+      "link": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/ Comments URL: https://news.ycombinator.com/item?id=50760520 Points: 166 # Comments: 64",
+      "date": "2026-12-04T13:35:38.000Z"
+    },
+    {
+      "title": "An OS with no threads: The Actor Model",
+      "link": "https://www.timdbg.com/posts/dbgos-actor-model/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.timdbg.com/posts/dbgos-actor-model/ Comments URL: https://news.ycombinator.com/item?id=50758542 Points: 178 # Comments: 78",
+      "date": "2026-12-04T09:34:13.000Z"
+    },
+    {
+      "title": "Intellectual Debt After Generative AI",
+      "link": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.noemamag.com/intellectual-debt-after-generative-ai/ Comments URL: https://news.ycombinator.com/item?id=50757517 Points: 290 # Comments: 245",
+      "date": "2026-12-04T07:24:44.000Z"
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "link": "https://drawsolve.com/blog/building-with-ai",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Author here. I’m a career mechanical/product-design engineer (23 years in hardware, first real software build) who left Big Tech in April to build a first-principles engineering physics engine solo with coding agents (LLMs formulate symbolic residual equations R(x) = 0), and an independent deterministic solver handles all the math and goal-seeking.Across 1,000+ sessions, ~300k LOC, and a test suit",
+      "date": "2026-12-04T00:55:48.000Z"
+    },
+    {
+      "title": "Creating tables and data entry in Datasette (Datasette Advent Day 3)",
+      "link": "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<blockquote cite=\"https://twitter.com/eastdakota/status/2128329678633287903\"><p>Do not ignore this. Do not underestimate it. Yes, we were briefed on something. Yes, it’s a big deal. No, we can’t give you all the details yet. But it is urgent to move encrypted systems to post-quantum (maybe more appropriately called post-AI) standards.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https://twitt",
-      "date": "2026-12-03T05:06:41.000Z"
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=i3dfR7xm3iI\">Creating tables and data entry in Datasette (Datasette Advent Day 3)</a></strong></p> Today's video covers creating tables in Datasette, inserting and updating data, altering tables, and setting up foreign key and many-to-many relationships. It also features the new ability to set the \"label column\" for a table (<a href=\"https://docs",
+      "date": "2026-12-03T23:59:21.000Z"
     },
     {
-      "title": "Datasette Charts: Datasette Advent Day 2",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette-charts/",
+      "title": "datasette-graphql 3.1a0",
+      "link": "https://simonwillison.net/2026/Dec/3/datasette-graphql/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=gRBVV3mzfgA\">Datasette Charts: Datasette Advent Day 2</a></strong></p> <a href=\"https://charts.datasette.io/\">Datasette Charts</a> is a brand new plugin for Datasette, which suggests charts automatically based on the shape of your data.</p> <p>I recorded a new video demo where I take iNaturalist sightings of brown pelicans and explore them using ",
-      "date": "2026-12-02T23:59:03.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.1a0\">datasette-graphql 3.1a0</a></p> <p>The most notable features in this release for the Datasette GraphQL API endpoint plugin:</p> <ul> <li>GraphQL queries now run as the signed-in actor, so they work on instances and tables that require authentication - whether the actor signed in with a cookie or a",
+      "date": "2026-12-03T19:04:57.000Z"
     },
     {
-      "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-      "link": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "link": "https://tailscale.com/blog/pqc-key-exchange",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html Comments URL: https://news.ycombinator.com/item?id=50736464 Points: 711 # Comments: 155",
-      "date": "2026-12-02T21:26:00.000Z"
+      "blurb": "Article URL: https://tailscale.com/blog/pqc-key-exchange Comments URL: https://news.ycombinator.com/item?id=50750276 Points: 475 # Comments: 89",
+      "date": "2026-12-03T18:29:02.000Z"
     },
     {
-      "title": "Anthropic and OpenAI should release their secret internal models",
-      "link": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "title": "When Teachers and Students Work With AI, More Friction Is Better",
+      "link": "https://edtechmagazine.com/k12/article/2026/12/when-teachers-and-students-work-ai-more-friction-better",
+      "source": "EdTech K-12",
+      "tag": "education",
+      "blurb": "When generative artificial intelligence was first discussed in my district (and we realized it wasn’t going away), we were told to just play around with it. So that’s what I did. I didn't use specific prompt formulas. Instead, I started talking to it like I was talking to a friend. I would brain dump, and sometimes that meant leaving typos and fragment sentences and then letting the AI figure out ",
+      "date": "2026-12-03T17:36:52.000Z"
+    },
+    {
+      "title": "Prelude 9B open European model",
+      "link": "https://openeurollm.eu/blog/prelude-announcement",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.dwarkesh.com/p/no-internal-external-gap Comments URL: https://news.ycombinator.com/item?id=50735572 Points: 695 # Comments: 442",
-      "date": "2026-12-02T20:28:54.000Z"
+      "blurb": "Article URL: https://openeurollm.eu/blog/prelude-announcement Comments URL: https://news.ycombinator.com/item?id=50749376 Points: 934 # Comments: 254",
+      "date": "2026-12-03T17:32:51.000Z"
     },
     {
-      "title": "datasette 1.0a47",
-      "link": "https://simonwillison.net/2026/Dec/2/datasette/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a47\">datasette 1.0a47</a></p> <p>Several neat new features in today's Datasette alpha:</p> <ul> <li>Incoming many-to-one rows are now represented on the table page in the same way as many-to-many rows in <a href=\"https://simonwillison.net/2026/Dec/1/datasette/\">Datasette 1.046</a>.</li> <li>You can now re-arr",
-      "date": "2026-12-02T20:09:05.000Z"
-    },
-    {
-      "title": "The demand for frontier intelligence",
-      "link": "https://openai.com/index/the-demand-for-frontier-intelligence",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-      "date": "2026-12-02T20:00:00.000Z"
-    },
-    {
-      "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
-      "link": "https://openai.com/business/customer-stories/leave-a-nest",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
-      "date": "2026-12-02T20:00:00.000Z"
-    },
-    {
-      "title": "B.C. home suspected of hosting North Korean 'laptop farm' raided by RCMP",
-      "link": "https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396",
+      "title": "Rex is now available to everyone",
+      "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.cbc.ca/news/canada/north-korea-remote-workers-home-raid-9.7432396 Comments URL: https://news.ycombinator.com/item?id=50731512 Points: 187 # Comments: 181",
-      "date": "2026-12-02T16:35:22.000Z"
+      "blurb": "Article URL: https://www.superlogical.com/updates/rex-available-to-everyone Comments URL: https://news.ycombinator.com/item?id=50749139 Points: 977 # Comments: 340",
+      "date": "2026-12-03T17:20:53.000Z"
     },
     {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "link": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "title": "How far behind are open-weight models?",
+      "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://gamemaker.io/en/blog/gamemaker-ai-contributions Comments URL: https://news.ycombinator.com/item?id=50729675 Points: 227 # Comments: 239",
-      "date": "2026-12-02T14:48:05.000Z"
+      "blurb": "Article URL: https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html Comments URL: https://news.ycombinator.com/item?id=50748168 Points: 746 # Comments: 586",
+      "date": "2026-12-03T16:22:57.000Z"
     },
     {
-      "title": "Joint statement on transition to post-quantum cryptography",
-      "link": "https://openai.com/index/joint-statement-post-quantum-cryptography",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
-      "date": "2026-12-02T08:00:00.000Z"
-    },
-    {
-      "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
-      "link": "https://openai.com/index/expanding-our-salesforce-partnership",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
-      "date": "2026-12-02T01:05:00.000Z"
-    },
-    {
-      "title": "Microsoft Pledges to Bake Safety Into Its AI for Schools. Some Observers Want More.",
-      "link": "https://www.edsurge.com/news/microsoft-pledges-to-bake-safety-into-its-ai-for-schools-some-observers-want-more",
+      "title": "Teaching in the Age of AI: Use It, Explain It, and Prepare Students for a World Transformed by It",
+      "link": "https://www.edsurge.com/news/teaching-in-the-age-of-ai-use-it-explain-it-and-prepare-students-for-a-world-transformed-by-it",
       "source": "EdSurge",
       "tag": "education",
-      "blurb": "The tech giant’s safety and privacy commitments come amid nationwide efforts to ban AI in schools.",
-      "date": "2026-12-02T00:00:00.000Z"
+      "blurb": "K-12 AI approaches should be multifaceted and, most importantly, include preparing students for a world transformed by AI.",
+      "date": "2026-12-03T00:00:00.000Z"
     }
   ]
 }
