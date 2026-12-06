@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-05T15:52:22.123Z",
+  "generatedAt": "2026-12-06T15:53:56.944Z",
   "items": [
     {
-      "title": "Quoting Lawrence Lessig",
-      "link": "https://simonwillison.net/2026/Dec/5/lawrence-lessig/",
+      "title": "LLM UI Smells and How to Avoid Them",
+      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 162 # Comments: 80",
+      "date": "2026-12-06T13:36:11.000Z"
+    },
+    {
+      "title": "Local models are good enough now",
+      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 200 # Comments: 125",
+      "date": "2026-12-06T12:32:50.000Z"
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 325 # Comments: 108",
+      "date": "2026-12-06T04:03:56.000Z"
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 260 # Comments: 98",
+      "date": "2026-12-06T02:14:12.000Z"
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 432 # Comments: 141",
+      "date": "2026-12-06T00:06:28.000Z"
+    },
+    {
+      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<blockquote cite=\"https://twitter.com/lessig/status/2117700723345338412\"><p>The point is that we live in a society where all sorts of important people constantly use others to do their writing and speaking and preparation for speaking. All of us have adapted to that reality by ignoring the fact that the writing is not done exclusively by the person said to have written the work. All of us understa",
-      "date": "2026-12-05T06:14:18.000Z"
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's inte",
+      "date": "2026-12-05T23:57:34.000Z"
     },
     {
-      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
-      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+      "title": "I gave Claude a $100 drone and some instructions",
+      "link": "https://oleksgorpynich.com/blog/claude-drone",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "https://github.com/openai/math/tree/main/preprints/Exotic-fo... Comments URL: https://news.ycombinator.com/item?id=50769342 Points: 234 # Comments: 148",
-      "date": "2026-12-05T01:56:13.000Z"
+      "blurb": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 279 # Comments: 107",
+      "date": "2026-12-05T23:13:03.000Z"
     },
     {
-      "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
-      "link": "https://andonlabs.com/evals/mmm-bench",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://andonlabs.com/evals/mmm-bench Comments URL: https://news.ycombinator.com/item?id=50769052 Points: 207 # Comments: 127",
-      "date": "2026-12-05T01:02:50.000Z"
-    },
-    {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "link": "https://echo.ls/dots-cwc/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://echo.ls/dots-cwc/ Comments URL: https://news.ycombinator.com/item?id=50768834 Points: 738 # Comments: 367",
-      "date": "2026-12-05T00:32:42.000Z"
-    },
-    {
-      "title": "Talk Python: Hello Python 3.15, now we can use 3.11",
-      "link": "https://simonwillison.net/2026/Dec/4/talk-python/",
+      "title": "datasette-llm 0.2a0",
+      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://talkpython.fm/episodes/show/571/hello-python-3.15-now-we-can-use-3.11\">Talk Python: Hello Python 3.15, now we can use 3.11</a></strong></p> I'm the guest on the latest episode of the Talk Python podcast with Michael Kennedy. We talked about a bunch of different topics - <a href=\"https://lite.datasette.io/\">Datasette Lite</a> and <a href=\"https://agent.datasette.io/\">Dat",
-      "date": "2026-12-04T23:54:46.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p> <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of",
+      "date": "2026-12-05T23:12:52.000Z"
     },
     {
-      "title": "Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)",
-      "link": "https://simonwillison.net/2026/Dec/4/datasette-lite/",
+      "title": "Quoting Joint statement from OpenAI and Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=NbAp4H3FQms\">Datasette in WebAssembly using Datasette Lite (Datasette Advent Day 4)</a></strong></p> Datasette Lite at at <a href=\"https://lite.datasette.io/\">lite.datasette.io</a> runs the server-side Datasette Python web application entirely in the browser, thanks to WebAssembly and <a href=\"https://pyodide.org/\">Pyodide</a>. Here's a video int",
-      "date": "2026-12-04T23:34:10.000Z"
+      "blurb": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and",
+      "date": "2026-12-05T18:13:53.000Z"
     },
     {
-      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
-      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "https://archive.ph/vNsW4 Comments URL: https://news.ycombinator.com/item?id=50767519 Points: 230 # Comments: 49",
-      "date": "2026-12-04T22:01:24.000Z"
+      "blurb": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1188 # Comments: 783",
+      "date": "2026-12-05T17:22:31.000Z"
     },
     {
-      "title": "November sponsors-only newsletter",
-      "link": "https://simonwillison.net/2026/Dec/4/november/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p>I just sent the November edition of my <a href=\"https://github.com/sponsors/simonw/\">sponsors-only monthly newsletter</a>. If you are a sponsor (or start a sponsorship now) you can <a href=\"https://github.com/simonw-private/monthly/blob/main/2026-11-november.md\">access it here</a>. This month:</p> <ul> <li>LLM inflection points at AIE Code Summit</li> <li>Engineering impact of LLMs on Lenny's P",
-      "date": "2026-12-04T18:48:52.000Z"
-    },
-    {
-      "title": "Claude still falls for old jailbreak exploits",
-      "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "link": "https://mistral.ai/products/vibe/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://spectrum.ieee.org/anthropic-ipo-security Comments URL: https://news.ycombinator.com/item?id=50764475 Points: 389 # Comments: 229",
-      "date": "2026-12-04T18:03:19.000Z"
+      "blurb": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 458 # Comments: 154",
+      "date": "2026-12-05T15:38:36.000Z"
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "link": "https://an.dywa.ng/ecc.html",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://an.dywa.ng/ecc.html Comments URL: https://news.ycombinator.com/item?id=50762585 Points: 957 # Comments: 644",
-      "date": "2026-12-04T16:00:11.000Z"
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "link": "https://openai.com/index/expanding-ai-access-california-government",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "date": "2026-12-04T16:00:00.000Z"
-    },
-    {
-      "title": "Sierra completes 3 months of work in 2 days with Codex",
-      "link": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
-      "date": "2026-12-04T00:00:00.000Z"
+      "blurb": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "date": "2026-12-05T09:00:00.000Z"
     }
   ]
 }
