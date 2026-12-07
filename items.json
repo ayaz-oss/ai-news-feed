@@ -1,101 +1,53 @@
 {
-  "generatedAt": "2026-12-06T15:53:56.944Z",
+  "generatedAt": "2026-12-07T20:04:51.715Z",
   "items": [
     {
-      "title": "LLM UI Smells and How to Avoid Them",
-      "link": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
-      "source": "Hacker News",
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "Article URL: https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb Comments URL: https://news.ycombinator.com/item?id=50783703 Points: 162 # Comments: 80",
-      "date": "2026-12-06T13:36:11.000Z"
+      "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
+      "date": "2026-12-07T18:28:21.000Z"
     },
     {
-      "title": "Local models are good enough now",
-      "link": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+      "title": "Little Snitch 7 is available",
+      "link": "https://www.obdev.at/products/littlesnitch/index.html",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.potluria.com/blog/local-models-are-good-enough-now Comments URL: https://news.ycombinator.com/item?id=50783316 Points: 200 # Comments: 125",
-      "date": "2026-12-06T12:32:50.000Z"
+      "blurb": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 162 # Comments: 95",
+      "date": "2026-12-07T16:35:15.000Z"
     },
     {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "link": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "title": "Critical Vulnerability Chain in TeamViewer Clients",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://microsoft.ai/news/mai-transcribe-2-5/ Comments URL: https://news.ycombinator.com/item?id=50780836 Points: 325 # Comments: 108",
-      "date": "2026-12-06T04:03:56.000Z"
+      "blurb": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 466 # Comments: 125",
+      "date": "2026-12-07T11:35:17.000Z"
     },
     {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "link": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "source": "Hacker News",
+      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
+      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "Article URL: https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond Comments URL: https://news.ycombinator.com/item?id=50780204 Points: 260 # Comments: 98",
-      "date": "2026-12-06T02:14:12.000Z"
+      "blurb": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
+      "date": "2026-12-07T11:21:08.000Z"
     },
     {
-      "title": "The bitter lesson for agent memory",
-      "link": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://hatchery.build/blog/the-bitter-lesson-for-agent-memory Comments URL: https://news.ycombinator.com/item?id=50779419 Points: 432 # Comments: 141",
-      "date": "2026-12-06T00:06:28.000Z"
-    },
-    {
-      "title": "Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-agent/",
+      "title": "LLM UI Smells & How to Avoid Them",
+      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=K3cf-0cBg9A\">Datasette Agent - an AI assistant for analyzing data in SQLite (Datasette Advent Day 4)</a></strong></p> A video introduction to <a href=\"https://agent.datasette.io/\">Datasette Agent</a>, the AI assistant for Datasette that can help analyze and explore data held in a SQLite database.</p> <p>This demo also shows Datasette Agent's inte",
-      "date": "2026-12-05T23:57:34.000Z"
+      "blurb": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more",
+      "date": "2026-12-07T05:33:18.000Z"
     },
     {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "link": "https://oleksgorpynich.com/blog/claude-drone",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://oleksgorpynich.com/blog/claude-drone Comments URL: https://news.ycombinator.com/item?id=50778976 Points: 279 # Comments: 107",
-      "date": "2026-12-05T23:13:03.000Z"
-    },
-    {
-      "title": "datasette-llm 0.2a0",
-      "link": "https://simonwillison.net/2026/Dec/5/datasette-llm/",
+      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
+      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.2a0\">datasette-llm 0.2a0</a></p> <p>Installing Datasette Agent always pulls in the <code>datasette-llm</code> dependency, which itself pulls in <a href=\"https://llm.datasette.io/\">LLM</a>.</p> <p><code>datasette-llm</code> now adds a <code>datasette llm</code> sub-command to Datasette which makes all of",
-      "date": "2026-12-05T23:12:52.000Z"
-    },
-    {
-      "title": "Quoting Joint statement from OpenAI and Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/5/joint-statement-from-openai-and-anthropic/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<blockquote cite=\"https://openai.com/index/joint-statement-recent-advances-cryptography/\"><p>In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and",
-      "date": "2026-12-05T18:13:53.000Z"
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "link": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "https://openai.com/index/joint-statement-recent-advances-cry... Comments URL: https://news.ycombinator.com/item?id=50775641 Points: 1188 # Comments: 783",
-      "date": "2026-12-05T17:22:31.000Z"
-    },
-    {
-      "title": "Mistral Vibe: The coding agent for chonky codebases",
-      "link": "https://mistral.ai/products/vibe/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://mistral.ai/products/vibe/ Comments URL: https://news.ycombinator.com/item?id=50774578 Points: 458 # Comments: 154",
-      "date": "2026-12-05T15:38:36.000Z"
-    },
-    {
-      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
-      "link": "https://openai.com/index/joint-statement-recent-advances-cryptography",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
-      "date": "2026-12-05T09:00:00.000Z"
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p> <p>In this video demo I use Datasette Ap",
+      "date": "2026-12-06T21:40:29.000Z"
     }
   ]
 }
