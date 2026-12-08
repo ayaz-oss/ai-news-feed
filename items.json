@@ -1,53 +1,77 @@
 {
-  "generatedAt": "2026-12-07T20:04:51.715Z",
+  "generatedAt": "2026-12-08T18:56:49.931Z",
   "items": [
     {
-      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
-      "link": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s working properly. But last week, it seemed to be all anyone…",
-      "date": "2026-12-07T18:28:21.000Z"
-    },
-    {
-      "title": "Little Snitch 7 is available",
-      "link": "https://www.obdev.at/products/littlesnitch/index.html",
+      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
+      "link": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.obdev.at/products/littlesnitch/index.html Comments URL: https://news.ycombinator.com/item?id=50797207 Points: 162 # Comments: 95",
-      "date": "2026-12-07T16:35:15.000Z"
+      "blurb": "Article URL: https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 225 # Comments: 63",
+      "date": "2026-12-08T18:09:27.000Z"
     },
     {
-      "title": "Critical Vulnerability Chain in TeamViewer Clients",
-      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/ Comments URL: https://news.ycombinator.com/item?id=50793983 Points: 466 # Comments: 125",
-      "date": "2026-12-07T11:35:17.000Z"
-    },
-    {
-      "title": "OpenAI’s chief scientist: “We must establish a stopping point”",
-      "link": "https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/",
+      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
+      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
       "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "Each time I speak to OpenAI’s chief scientist, Jakub Pachocki, he sounds more worried about the future than he did the time before. “The scenario I am most concerned about is that we will enter an arms race on AI,” he told me last Tuesday. “I’m worried that unchecked development could lead to systems that…",
-      "date": "2026-12-07T11:21:08.000Z"
+      "blurb": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
+      "date": "2026-12-08T17:00:00.000Z"
     },
     {
-      "title": "LLM UI Smells & How to Avoid Them",
-      "link": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
-      "source": "Simon Willison",
+      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
+      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
+      "source": "Hacker News",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb\">LLM UI Smells &amp; How to Avoid Them</a></strong></p> Everyone is familiar with the tells of LLM-generated text - \"worth naming\", \"No X, no Y\", \"that's why X mattered\", <a href=\"https://tools.simonwillison.net/llm-cliche-highlighter\">etc</a>. The more you lean into tools like Claude to help with UI design the more",
-      "date": "2026-12-07T05:33:18.000Z"
+      "blurb": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 361 # Comments: 256",
+      "date": "2026-12-08T14:48:53.000Z"
     },
     {
-      "title": "Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)",
-      "link": "https://simonwillison.net/2026/Dec/6/datasette-apps/",
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "date": "2026-12-08T08:00:00.000Z"
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "link": "https://openai.com/index/millennium-expands-openai-access",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "date": "2026-12-08T05:00:00.000Z"
+    },
+    {
+      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
+      "link": "https://simonwillison.net/2026/Dec/7/llm/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=nOL3aDkAjZg\">Datasette Apps - build custom HTML+JS apps against your data in Datasette (Datasette Advent Day 6)</a></strong></p> Datasette Apps are HTML+JavaScript applications that live inside Datasette, running in a sandbox that allows them controlled access to run queries against attached databases.</p> <p>In this video demo I use Datasette Ap",
-      "date": "2026-12-06T21:40:29.000Z"
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p> I've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette",
+      "date": "2026-12-07T23:57:32.000Z"
+    },
+    {
+      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 642 # Comments: 620",
+      "date": "2026-12-07T23:34:06.000Z"
+    },
+    {
+      "title": "A web app for running live transcription through Cohere Transcribe 2",
+      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p> <p>The new models score well on <a href=\"https://hu",
+      "date": "2026-12-07T21:46:56.000Z"
+    },
+    {
+      "title": "datasette-llm 0.3a0",
+      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in",
+      "date": "2026-12-07T07:03:41.000Z"
     }
   ]
 }
