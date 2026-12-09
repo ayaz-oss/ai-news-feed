@@ -1,77 +1,101 @@
 {
-  "generatedAt": "2026-12-08T18:56:49.931Z",
+  "generatedAt": "2026-12-09T21:32:18.189Z",
   "items": [
     {
-      "title": "Senators at Jensen Huang's Hearing Got $1.2M in Anthropic-Related Donations",
-      "link": "https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations",
+      "title": "France bill would jail Monero and crypto-mixer users for five years",
+      "link": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.inkl.com/news/19-senators-at-jensen-huangs-nvidia-china-chips-hearing-linked-to-1-2m-in-anthropic-related-donations Comments URL: https://news.ycombinator.com/item?id=50812001 Points: 225 # Comments: 63",
-      "date": "2026-12-08T18:09:27.000Z"
+      "blurb": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s Comments URL: https://news.ycombinator.com/item?id=50826852 Points: 166 # Comments: 141",
+      "date": "2026-12-09T18:48:27.000Z"
     },
     {
-      "title": "The creator of Pokémon Go has built an AI model that mirrors the real world",
-      "link": "https://www.technologyreview.com/2026/12/08/1151617/creator-pokemon-go-ai-model-real-world/",
+      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
+      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 159 # Comments: 50",
+      "date": "2026-12-09T18:24:12.000Z"
+    },
+    {
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "date": "2026-12-09T18:00:00.000Z"
+    },
+    {
+      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
+      "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ Comments URL: https://news.ycombinator.com/item?id=50825765 Points: 445 # Comments: 303",
+      "date": "2026-12-09T17:39:04.000Z"
+    },
+    {
+      "title": "Anthropic tries to block Claude from being used to crack security systems",
+      "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 177 # Comments: 163",
+      "date": "2026-12-09T17:06:21.000Z"
+    },
+    {
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "date": "2026-12-09T16:00:00.000Z"
+    },
+    {
+      "title": "Theta – A foundation model trained on neural network weights directly",
+      "link": "https://weightspacelabs.ai/theta/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 409 # Comments: 148",
+      "date": "2026-12-09T14:59:58.000Z"
+    },
+    {
+      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
+      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
       "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "Niantic Spatial has unveiled Vega, an AI model that can turn photos and sensor data into an accurate 3D map of the real world much faster than previously possible. The company—a spinout from Niantic, which created the hugely popular mobile game Pokémon Go—says the model will help machines navigate the real world. Today’s frontier models…",
-      "date": "2026-12-08T17:00:00.000Z"
+      "blurb": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
+      "date": "2026-12-09T14:54:05.000Z"
     },
     {
-      "title": "On Donald Knuth’s lecture “Claude and The Art of Computer Programming”",
-      "link": "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end",
-      "source": "Hacker News",
+      "title": "Fraud prevention as a catalyst for growth",
+      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
+      "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "Article URL: https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end Comments URL: https://news.ycombinator.com/item?id=50809071 Points: 361 # Comments: 256",
-      "date": "2026-12-08T14:48:53.000Z"
+      "blurb": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
+      "date": "2026-12-09T14:22:13.000Z"
     },
     {
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "link": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "title": "How much water and electricity does AI use?",
+      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "date": "2026-12-08T08:00:00.000Z"
+      "blurb": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+      "date": "2026-12-09T09:00:00.000Z"
     },
     {
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "link": "https://openai.com/index/millennium-expands-openai-access",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "date": "2026-12-08T05:00:00.000Z"
+      "title": "How AI Can Help Students Improve Their Own Thinking",
+      "link": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
+      "source": "EdSurge",
+      "tag": "education",
+      "blurb": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them.",
+      "date": "2026-12-09T00:00:00.000Z"
     },
     {
-      "title": "The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)",
-      "link": "https://simonwillison.net/2026/Dec/7/llm/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=Sseapp4W3yk\">The LLM CLI tool with reasoning, OpenAI endpoints, and integration with Datasette (Datasette Advent Day 7)</a></strong></p> I've expanded the scope of my <a href=\"https://datasette.io/advent\">advent calendar series</a> to include other projects in the wider Datasette ecosystem, so today's video is about <a href=\"https://llm.datasette",
-      "date": "2026-12-07T23:57:32.000Z"
-    },
-    {
-      "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
-      "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://twitter.com/__alpoge__/status/2130080183470411888 Comments URL: https://news.ycombinator.com/item?id=50802204 Points: 642 # Comments: 620",
-      "date": "2026-12-07T23:34:06.000Z"
-    },
-    {
-      "title": "A web app for running live transcription through Cohere Transcribe 2",
-      "link": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p>Cohere <a href=\"https://cohere.com/blog/transcribe-2\">released their new Transcribe 2 family</a> of speech-to-text models this morning - two models, one full-sized and one \"nano\" variant, both under the Apache 2.0 license. I had Claude Opus 5.5 help build a web app for exercising the models which upgrades them to handle live transcription.</p> <p>The new models score well on <a href=\"https://hu",
-      "date": "2026-12-07T21:46:56.000Z"
-    },
-    {
-      "title": "datasette-llm 0.3a0",
-      "link": "https://simonwillison.net/2026/Dec/7/datasette-llm-2/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llm/releases/tag/0.3a0\">datasette-llm 0.3a0</a></p> <blockquote> <ul> <li>Users with the new <code>manage-llm-models</code> permission can choose the default model for each purpose, and which models are allowed or blocked, at <code>/-/llm</code>. Settings in <code>datasette.yaml</code> take priority. Changes are stored in",
-      "date": "2026-12-07T07:03:41.000Z"
+      "title": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
+      "link": "https://www.edsurge.com/news/ai-toys-are-entering-early-childhood-where-is-the-evidence-that-they-help-children-learn",
+      "source": "EdSurge",
+      "tag": "education",
+      "blurb": "Research raises questions about what young children learn when their stuffed animals start talking back.",
+      "date": "2026-12-08T00:00:00.000Z"
     }
   ]
 }
