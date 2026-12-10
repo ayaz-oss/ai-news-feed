@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-09T21:32:18.189Z",
+  "generatedAt": "2026-12-10T23:20:26.505Z",
   "items": [
     {
-      "title": "France bill would jail Monero and crypto-mixer users for five years",
-      "link": "https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s",
+      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
+      "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.msn.com/en-us/money/general/france-bill-would-jail-monero-and-crypto-mixer-users-for-five-years/ar-AA2jdC1s Comments URL: https://news.ycombinator.com/item?id=50826852 Points: 166 # Comments: 141",
-      "date": "2026-12-09T18:48:27.000Z"
+      "blurb": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/ Comments URL: https://news.ycombinator.com/item?id=50842707 Points: 319 # Comments: 190",
+      "date": "2026-12-10T19:11:45.000Z"
     },
     {
-      "title": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges",
-      "link": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+      "title": "Gemini Transcribe 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges Comments URL: https://news.ycombinator.com/item?id=50826435 Points: 159 # Comments: 50",
-      "date": "2026-12-09T18:24:12.000Z"
+      "blurb": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 353 # Comments: 206",
+      "date": "2026-12-10T17:17:34.000Z"
     },
     {
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "link": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "title": "Investing in San Francisco",
+      "link": "https://openai.com/index/investing-in-san-francisco-housing",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
-      "date": "2026-12-09T18:00:00.000Z"
+      "blurb": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "date": "2026-12-10T15:00:00.000Z"
     },
     {
-      "title": "Solitaire shows ads on Windows 11, charges $19.99 a year to remove them",
-      "link": "https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.windowslatest.com/2026/12/09/solitaire-was-free-from-windows-3-0-to-windows-7-now-it-shows-mattress-ads-on-windows-11-and-wants-19-99-a-year-to-go-ad-free-on-one-pc-and-some-paying-players-say-ads-came-back/ Comments URL: https://news.ycombinator.com/item?id=50825765 Points: 445 # Comments: 303",
-      "date": "2026-12-09T17:39:04.000Z"
-    },
-    {
-      "title": "Anthropic tries to block Claude from being used to crack security systems",
-      "link": "https://www.bbc.com/news/articles/cmg46px4gee7o",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.bbc.com/news/articles/cmg46px4gee7o Comments URL: https://news.ycombinator.com/item?id=50825328 Points: 177 # Comments: 163",
-      "date": "2026-12-09T17:06:21.000Z"
-    },
-    {
-      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
-      "link": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "title": "Honoring human rights defenders",
+      "link": "https://openai.com/index/honoring-human-rights-defenders",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
-      "date": "2026-12-09T16:00:00.000Z"
+      "blurb": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "date": "2026-12-10T14:00:00.000Z"
     },
     {
-      "title": "Theta – A foundation model trained on neural network weights directly",
-      "link": "https://weightspacelabs.ai/theta/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://weightspacelabs.ai/theta/ Comments URL: https://news.ycombinator.com/item?id=50823377 Points: 409 # Comments: 148",
-      "date": "2026-12-09T14:59:58.000Z"
-    },
-    {
-      "title": "A landmark report forecast AI doom by 2030. We checked if it’s on track",
-      "link": "https://www.technologyreview.com/2026/12/09/1151901/ai-2027-report-checked-if-on-track/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "In April 2025, a nonprofit research group called the AI Futures Project released an influential report called “AI 2027,” which attempted to predict, in extreme detail, exactly how AI might develop over the following months and years. Its lead author Daniel Kokotajlo was a former OpenAI researcher whose previous attempt at prediction, “What 2026 Looks…",
-      "date": "2026-12-09T14:54:05.000Z"
-    },
-    {
-      "title": "Fraud prevention as a catalyst for growth",
-      "link": "https://www.technologyreview.com/2026/12/09/1148896/fraud-prevention-as-a-catalyst-for-growth/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "At financing platform Fundwell, the organization wanted to go beyond lending to build a full suite of digital and financial tools that could help businesses manage money more efficiently. It was struggling to scale, however. New applicants had to go through a cumbersome process of uploading documents, leading many to abandon signing on or requiring…",
-      "date": "2026-12-09T14:22:13.000Z"
-    },
-    {
-      "title": "How much water and electricity does AI use?",
-      "link": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "title": "Additional privacy information for Australian users",
+      "link": "https://openai.com/policies/au-privacy-information",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "date": "2026-12-09T09:00:00.000Z"
+      "blurb": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "date": "2026-12-10T12:00:00.000Z"
     },
     {
-      "title": "How AI Can Help Students Improve Their Own Thinking",
-      "link": "https://www.edsurge.com/news/how-ai-can-help-students-to-improve-their-own-thinking",
+      "title": "Reconstructing molecular structures with AI",
+      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "date": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "title": "Quoting Claude Model 4",
+      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<blockquote cite=\"https://alignment.anthropic.com/2026/pretraining-misalignment/#figure-25\"><p>If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this re",
+      "date": "2026-12-10T07:35:15.000Z"
+    },
+    {
+      "title": "PSF Fundraiser campaign for 2026",
+      "link": "https://simonwillison.net/2026/Dec/10/donate/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong><a href=\"https://donate.python.org/\">PSF Fundraiser campaign for 2026</a></strong></p> Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p> <p>Here's mine - I decided to recreate myself as a karaoke snake:</p> <p><img alt=\"It's a light purple snake with a dark purple bandana, sunglasses, and a hairstyle that looks like how I want my hair to",
+      "date": "2026-12-10T01:39:20.000Z"
+    },
+    {
+      "title": "Teaching AI With Empathy — and an Eye on the Future",
+      "link": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
       "source": "EdSurge",
       "tag": "education",
-      "blurb": "As AI use grows, it will be increasingly important that students stop believing AI knows best and learn to question the answers in front of them.",
-      "date": "2026-12-09T00:00:00.000Z"
+      "blurb": "Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
+      "date": "2026-12-10T00:00:00.000Z"
     },
     {
-      "title": "AI Toys Are Entering Early Childhood. Where Is the Evidence That They Help Children Learn?",
-      "link": "https://www.edsurge.com/news/ai-toys-are-entering-early-childhood-where-is-the-evidence-that-they-help-children-learn",
-      "source": "EdSurge",
-      "tag": "education",
-      "blurb": "Research raises questions about what young children learn when their stuffed animals start talking back.",
-      "date": "2026-12-08T00:00:00.000Z"
+      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
+      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p> <a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href=\"https://github.com/ggml-org/ll",
+      "date": "2026-12-09T23:56:27.000Z"
+    },
+    {
+      "title": "datasette-llama-server-mac 1.1.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0\">datasette-llama-server-mac 1.1.1a0</a></p> <p>A cheeky little plugin that bundles the latest complied macOS binary of <code>llama-server</code> from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> - I built this so I could include this <code>uvx</code> one-liner in my <",
+      "date": "2026-12-09T22:58:54.000Z"
+    },
+    {
+      "title": "datasette-llama-server 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0\">datasette-llama-server 0.1a0</a></p> <p>The <a href=\"https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md\">llama-server</a> binary from the <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> project is a gem - it can serve any GGUF model from Hugging Face wit",
+      "date": "2026-12-09T22:49:53.000Z"
     }
   ]
 }
