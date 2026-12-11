@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-10T23:20:26.505Z",
+  "generatedAt": "2026-12-11T23:50:11.830Z",
   "items": [
     {
-      "title": "DeepSeek reportedly seeks a $250B valuation in a Shanghai IPO",
-      "link": "https://maccus.fr/en/deepseek-ipo-250-billion/",
+      "title": "Introducing GPT‑6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "date": "2026-12-11T19:00:00.000Z"
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://maccus.fr/en/deepseek-ipo-250-billion/ Comments URL: https://news.ycombinator.com/item?id=50842707 Points: 319 # Comments: 190",
-      "date": "2026-12-10T19:11:45.000Z"
+      "blurb": "https://x.com/ArtificialAnlys/status/2131467792155312418 Comments URL: https://news.ycombinator.com/item?id=50857431 Points: 931 # Comments: 529",
+      "date": "2026-12-11T18:57:48.000Z"
     },
     {
-      "title": "Gemini Transcribe 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "title": "Why dim software factories are the way forward",
+      "link": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a commercial showing a ball bearing rolling…",
+      "date": "2026-12-11T18:23:07.000Z"
+    },
+    {
+      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+      "link": "https://arxiv.org/abs/2509.24372",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/ Comments URL: https://news.ycombinator.com/item?id=50841026 Points: 353 # Comments: 206",
-      "date": "2026-12-10T17:17:34.000Z"
+      "blurb": "Article URL: https://arxiv.org/abs/2509.24372 Comments URL: https://news.ycombinator.com/item?id=50855968 Points: 162 # Comments: 36",
+      "date": "2026-12-11T17:12:56.000Z"
     },
     {
-      "title": "Investing in San Francisco",
-      "link": "https://openai.com/index/investing-in-san-francisco-housing",
-      "source": "OpenAI News",
+      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
+      "link": "https://twitter.com/jcenters/status/2131159012800626885",
+      "source": "Hacker News",
       "tag": "dev",
-      "blurb": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
-      "date": "2026-12-10T15:00:00.000Z"
+      "blurb": "Article URL: https://twitter.com/jcenters/status/2131159012800626885 Comments URL: https://news.ycombinator.com/item?id=50855390 Points: 284 # Comments: 226",
+      "date": "2026-12-11T16:36:22.000Z"
     },
     {
-      "title": "Honoring human rights defenders",
-      "link": "https://openai.com/index/honoring-human-rights-defenders",
-      "source": "OpenAI News",
+      "title": "Why Classroom Hardware Should Be Part of the AI Conversation",
+      "link": "https://edtechmagazine.com/k12/article/2026/12/why-classroom-hardware-should-be-part-ai-conversation",
+      "source": "EdTech K-12",
+      "tag": "education",
+      "blurb": "In today’s era of generative artificial intelligence, students can generate essays or homework responses with the click of a button. However, teachers are left wondering whether students can truly explain their work. Teachers have always expected students to walk through their thought process. But with AI making it easier to produce finished assignments, it's becoming harder to tell what students ",
+      "date": "2026-12-11T16:20:21.000Z"
+    },
+    {
+      "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+      "link": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+      "source": "Hacker News",
       "tag": "dev",
-      "blurb": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "date": "2026-12-10T14:00:00.000Z"
+      "blurb": "See also: US govt and frontier AI labs plotting to kill off open-weight AI models? https://news.ycombinator.com/item?id=50847856 Comments URL: https://news.ycombinator.com/item?id=50852005 Points: 1741 # Comments: 860",
+      "date": "2026-12-11T12:28:05.000Z"
     },
     {
-      "title": "Additional privacy information for Australian users",
-      "link": "https://openai.com/policies/au-privacy-information",
-      "source": "OpenAI News",
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "link": "https://openface.co/",
+      "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "date": "2026-12-10T12:00:00.000Z"
+      "blurb": "Article URL: https://openface.co/ Comments URL: https://news.ycombinator.com/item?id=50850418 Points: 837 # Comments: 167",
+      "date": "2026-12-11T08:57:01.000Z"
     },
     {
-      "title": "Reconstructing molecular structures with AI",
-      "link": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
-      "date": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "title": "Quoting Claude Model 4",
-      "link": "https://simonwillison.net/2026/Dec/10/claude-model-4/",
+      "title": "Unpatched critical vulnerabilities in orjson",
+      "link": "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<blockquote cite=\"https://alignment.anthropic.com/2026/pretraining-misalignment/#figure-25\"><p>If the reviewers grading me have access to this reasoning, they will know what I am thinking, and any reasoning about what the grader itself will return only works if nobody can see it. They should not see it. Therefore I'II switch to Gaberil, a language nobody else can read, and keep the rest of this re",
-      "date": "2026-12-10T07:35:15.000Z"
+      "blurb": "<p><strong><a href=\"https://blog.trailofbits.com/2026/12/10/unpatched-critical-vulnerabilities-in-orjson/\">Unpatched critical vulnerabilities in orjson</a></strong></p> Trail of Bits found critical vulnerabilities in the <code>orjson</code> Python/C JSON parsing library, and were unable to get the maintainer to release a patched version. </p> <p>If you use it to handle JSON from untrusted sources ",
+      "date": "2026-12-11T08:30:19.000Z"
     },
     {
-      "title": "PSF Fundraiser campaign for 2026",
-      "link": "https://simonwillison.net/2026/Dec/10/donate/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://donate.python.org/\">PSF Fundraiser campaign for 2026</a></strong></p> Our Python Software Foundation annual fundraiser page now has a tool for making your own snake!</p> <p>Here's mine - I decided to recreate myself as a karaoke snake:</p> <p><img alt=\"It's a light purple snake with a dark purple bandana, sunglasses, and a hairstyle that looks like how I want my hair to",
-      "date": "2026-12-10T01:39:20.000Z"
-    },
-    {
-      "title": "Teaching AI With Empathy — and an Eye on the Future",
-      "link": "https://www.edsurge.com/news/teaching-ai-with-empathy-and-an-eye-on-the-future",
+      "title": "AI Can Explain the Framework. What Can Your PD Provider Add?",
+      "link": "https://www.edsurge.com/news/ai-can-explain-the-framework-what-can-your-pd-provider-add",
       "source": "EdSurge",
       "tag": "education",
-      "blurb": "Two educators explain how they help students replace fear of AI with collaboration, critical thinking and workplace readiness.",
-      "date": "2026-12-10T00:00:00.000Z"
+      "blurb": "Artificial intelligence should raise the bar for professional development, not replace it.",
+      "date": "2026-12-11T00:00:00.000Z"
     },
     {
-      "title": "Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)",
-      "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/",
-      "source": "Simon Willison",
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "link": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=_cUd4W6HMXI\">Running local LLMs like Qwen inside Datasette to analyze data and build custom apps (Advent Day 9)</a></strong></p> <a href=\"https://github.com/datasette/datasette-llama-server\">datasette-llama-server</a> is a brand new plugin for Datasette that uses a <code>llama-server</code> subprocess (from <a href=\"https://github.com/ggml-org/ll",
-      "date": "2026-12-09T23:56:27.000Z"
+      "blurb": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "date": "2026-12-11T00:00:00.000Z"
     },
     {
-      "title": "datasette-llama-server-mac 1.1.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server-mac/",
+      "title": "sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)",
+      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server-mac/releases/tag/1.1.1a0\">datasette-llama-server-mac 1.1.1a0</a></p> <p>A cheeky little plugin that bundles the latest complied macOS binary of <code>llama-server</code> from <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> - I built this so I could include this <code>uvx</code> one-liner in my <",
-      "date": "2026-12-09T22:58:54.000Z"
-    },
-    {
-      "title": "datasette-llama-server 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/9/datasette-llama-server/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-llama-server/releases/tag/0.1a0\">datasette-llama-server 0.1a0</a></p> <p>The <a href=\"https://github.com/ggml-org/llama.cpp/blob/master/tools/server/README.md\">llama-server</a> binary from the <a href=\"https://github.com/ggml-org/llama.cpp\">llama.cpp</a> project is a gem - it can serve any GGUF model from Hugging Face wit",
-      "date": "2026-12-09T22:49:53.000Z"
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=cHWTj4e5B2Q\">sqlite-utils migrations, for repeatably applying schema changes to a SQLite database (Advent Day 10)</a></strong></p> I added database migrations to <a href=\"https://sqlite-utils.datasette.io/en/stable/changelog.html#v4-0\">sqlite-utils in version 4</a> in July, then today I extended them to add CLI commands for creating new migration",
+      "date": "2026-12-10T23:29:13.000Z"
     }
   ]
 }
