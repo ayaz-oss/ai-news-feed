@@ -1,45 +1,45 @@
 {
-  "generatedAt": "2026-12-12T22:37:00.966Z",
+  "generatedAt": "2026-12-13T22:05:49.842Z",
   "items": [
     {
-      "title": "Search smuggling: AI rigs its research to prove its point",
-      "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.danshapiro.com/blog/2026/12/search-smuggling/ Comments URL: https://news.ycombinator.com/item?id=50863065 Points: 679 # Comments: 196",
-      "date": "2026-12-12T06:09:21.000Z"
+      "blurb": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 225 # Comments: 178",
+      "date": "2026-12-13T19:06:06.000Z"
     },
     {
-      "title": "Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)",
-      "link": "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
-      "source": "Simon Willison",
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "source": "Hacker News",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=3t8vW4eu6eM\">Adding GraphQL support to Datasette, and assembling queries with Datasette Agent (Advent Day 11)</a></strong></p> The <a href=\"https://github.com/simonw/datasette-graphql\">datasette-graphql</a> plugin adds a GraphQL endpoint to Datasette, so you can run GraphQL queries against your data in SQLite.</p> <p>The <a href=\"https://github.c",
-      "date": "2026-12-11T23:52:35.000Z"
+      "blurb": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 205 # Comments: 35",
+      "date": "2026-12-13T14:26:20.000Z"
     },
     {
-      "title": "GPT-6.3 Astra",
-      "link": "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
+      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
+      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://openai.com/index/introducing-gpt-6-3-astra/\">GPT-6.3 Astra</a></strong></p> Presumably OpenAI's last flagship model of 2026? It looks like it's a really good one.</p> <p>OpenAI's self-reported benchmarks are strong:</p> <blockquote> <p>On Terminal-Bench 4.1, GPT‑6.3 Astra scores higher than both Gemini 4 Neon and Claude Fable 5.2, at one-tenth of Fable’s cost per task.<",
-      "date": "2026-12-11T22:30:41.000Z"
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p> This video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protoco",
+      "date": "2026-12-12T23:54:53.000Z"
     },
     {
-      "title": "datasette-graphql 3.2a0",
-      "link": "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+      "title": "datasette-auth-atproto 0.1",
+      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette-graphql/releases/tag/3.2a0\">datasette-graphql 3.2a0</a></p> <blockquote> <ul> <li>Optional integration with <a href=\"https://agent.datasette.io/\">Datasette Agent</a>. If you install <code>datasette-graphql</code> alongside Datasette Agent, the agent gains tools to help compose and test GraphQL queries. <a href=\"https://githu",
-      "date": "2026-12-11T21:16:05.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p> <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol id",
+      "date": "2026-12-12T23:35:39.000Z"
     },
     {
-      "title": "sqlite-utils 4.3",
-      "link": "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
-      "source": "Simon Willison",
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "source": "Hacker News",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.3\">sqlite-utils 4.3</a></p> <p>As is increasingly the case this month, recording <a href=\"https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/\">an advent calendar video</a> about migrations in <code>sqlite-utils</code> inspired me to add a new feature: you can now create and update migration files",
-      "date": "2026-12-10T23:17:18.000Z"
+      "blurb": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 208 # Comments: 51",
+      "date": "2026-12-12T21:18:38.000Z"
     }
   ]
 }
