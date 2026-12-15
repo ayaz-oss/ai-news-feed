@@ -1,45 +1,101 @@
 {
-  "generatedAt": "2026-12-13T22:05:49.842Z",
+  "generatedAt": "2026-12-15T02:28:59.047Z",
   "items": [
     {
-      "title": "AI is writing the equivalent of the public internet every 15 days",
-      "link": "https://www.sid.ai/research/llm-output-vs-human-text",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.sid.ai/research/llm-output-vs-human-text Comments URL: https://news.ycombinator.com/item?id=50879862 Points: 225 # Comments: 178",
-      "date": "2026-12-13T19:06:06.000Z"
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "link": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md Comments URL: https://news.ycombinator.com/item?id=50876782 Points: 205 # Comments: 35",
-      "date": "2026-12-13T14:26:20.000Z"
-    },
-    {
-      "title": "Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)",
-      "link": "https://simonwillison.net/2026/Dec/12/sign-in-with-bluesky/",
+      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
+      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=f6HoRQdFVXw\">Sign in with Bluesky for Datasette, plus an introduction to Datasette permissions (Advent Day 12)</a></strong></p> This video introduces the brand new <a href=\"https://github.com/datasette/datasette-auth-atproto\">datasette-auth-atproto</a> plugin for Datasette, which adds the ability to \"Sign in with Bluesky\", or any other AT Protoco",
-      "date": "2026-12-12T23:54:53.000Z"
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-14-extract-columns\">Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></strong></p> Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (<a href=\"https://github.com/simonw/datasette/pull/3225\">PR here</a>), which adds a UI to Datasette for refactoring a",
+      "date": "2026-12-14T23:52:55.000Z"
     },
     {
-      "title": "datasette-auth-atproto 0.1",
-      "link": "https://simonwillison.net/2026/Dec/12/datasette-auth-atproto/",
+      "title": "Quoting Sarah Drasner",
+      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-auth-atproto/releases/tag/0.1\">datasette-auth-atproto 0.1</a></p> <p>A new authentication plugin for Datasette, and the subject of <a href=\"https://github.com/datasette/datasette-auth-atproto\">today's advent video</a>. It lets you sign in to any Datasette instance using a Bluesky account or other compatible AT Protocol id",
-      "date": "2026-12-12T23:35:39.000Z"
+      "blurb": "<blockquote cite=\"https://sarah.dev/blog/recalculating-how-we-use-webassembly/\"><p><strong>AI has changed things</strong>: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p> <p>You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edg",
+      "date": "2026-12-14T23:01:10.000Z"
     },
     {
-      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "link": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "title": "sqlite-utils 4.4",
+      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.4\">sqlite-utils 4.4</a></p> <blockquote> <p><code>table.transform()</code> and <code>table.extract()</code> now accept a <code>before_swap=</code> callback. You can use this to <a href=\"https://sqlite-utils.datasette.io/en/latest/python-api.html#python-api-before-swap\">inspect or modify the replacement tabl",
+      "date": "2026-12-14T22:41:58.000Z"
+    },
+    {
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "date": "2026-12-14T20:00:00.000Z"
+    },
+    {
+      "title": "The AI clone economy",
+      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
+      "date": "2026-12-14T18:07:49.000Z"
+    },
+    {
+      "title": "Meet Skydive",
+      "link": "https://openai.com/index/meet-skydive",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "date": "2026-12-14T18:00:00.000Z"
+    },
+    {
+      "title": "Is insurance the answer?",
+      "link": "https://openai.com/index/is-insurance-the-answer",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "date": "2026-12-14T18:00:00.000Z"
+    },
+    {
+      "title": "Show HN: Grad – open-source post-training stack for developers",
+      "link": "https://github.com/gradiated/grad",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/ Comments URL: https://news.ycombinator.com/item?id=50869724 Points: 208 # Comments: 51",
-      "date": "2026-12-12T21:18:38.000Z"
+      "blurb": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with.we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from tha",
+      "date": "2026-12-14T17:25:06.000Z"
+    },
+    {
+      "title": "Gemini Agent",
+      "link": "https://gemini.google/overview/agent/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 416 # Comments: 208",
+      "date": "2026-12-14T17:12:31.000Z"
+    },
+    {
+      "title": "Ask HN: How do you deal with AI anxiety?",
+      "link": "https://news.ycombinator.com/item?id=50890747",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models be",
+      "date": "2026-12-14T14:50:12.000Z"
+    },
+    {
+      "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
+      "link": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
+      "source": "EdSurge",
+      "tag": "education",
+      "blurb": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
+      "date": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
+      "link": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
+      "source": "EdSurge",
+      "tag": "education",
+      "blurb": "Vendors should have to prove their AI products improve learning, protect student data and leave teachers in charge.",
+      "date": "2026-12-14T00:00:00.000Z"
     }
   ]
 }
