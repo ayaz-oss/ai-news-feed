@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-15T02:28:59.047Z",
+  "generatedAt": "2026-12-16T02:32:34.548Z",
   "items": [
     {
-      "title": "Refactoring tables in Datasette with \"extract columns\" (Datasette Advent Day 14)",
-      "link": "https://simonwillison.net/2026/Dec/14/refactoring-tables/",
+      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
+      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-14-extract-columns\">Refactoring tables in Datasette with &quot;extract columns&quot; (Datasette Advent Day 14)</a></strong></p> Today's demo is a feature that I just landed but have not yet released in an alpha - \"extract columns\" (<a href=\"https://github.com/simonw/datasette/pull/3225\">PR here</a>), which adds a UI to Datasette for refactoring a",
-      "date": "2026-12-14T23:52:55.000Z"
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p> <a href=\"https://fly.io/\">Fly.io</a> released <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a> today - the upgraded version of their Sprites sandboxing product, which I first wrote about <a href=\"https://simonwi",
+      "date": "2026-12-15T23:54:07.000Z"
     },
     {
-      "title": "Quoting Sarah Drasner",
-      "link": "https://simonwillison.net/2026/Dec/14/sarah-drasner/",
+      "title": "datasette-agent-sandbox-sprites 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<blockquote cite=\"https://sarah.dev/blog/recalculating-how-we-use-webassembly/\"><p><strong>AI has changed things</strong>: it absorbs a lot of the toolchain and FFI/binding friction that kept teams away from targeting WASM, while creating a massive new need for fast, portable sandboxes. [...]</p> <p>You don't need a Google-sized platform team to care anymore. If you're building plugin systems, edg",
-      "date": "2026-12-14T23:01:10.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p> <p>A new plugin for <a href=\"https://agent.datasette.io/\">Datasette Agent</a> that lets your agent sessions execute code in a sandbox powered by Fly's new <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a>. See <a href=\"https://s",
+      "date": "2026-12-15T22:58:14.000Z"
     },
     {
-      "title": "sqlite-utils 4.4",
-      "link": "https://simonwillison.net/2026/Dec/14/sqlite-utils/",
+      "title": "datasette-agent-sandbox 0.1a0",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/sqlite-utils/releases/tag/4.4\">sqlite-utils 4.4</a></p> <blockquote> <p><code>table.transform()</code> and <code>table.extract()</code> now accept a <code>before_swap=</code> callback. You can use this to <a href=\"https://sqlite-utils.datasette.io/en/latest/python-api.html#python-api-before-swap\">inspect or modify the replacement tabl",
-      "date": "2026-12-14T22:41:58.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0\">datasette-agent-sandbox 0.1a0</a></p> <p>An underlying abstraction that currently powers just <a href=\"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/\">datasette-agent-sandbox-sprites</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-agent\">dataset",
+      "date": "2026-12-15T22:50:58.000Z"
     },
     {
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "link": "https://openai.com/index/norad-tracks-santa-2026",
+      "title": "datasette-secrets 0.3a1",
+      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p> <p>This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your <code>internal.db</code> database.</p> <p>The new release fixes one minor bug and upgrades the UI.</p> <p><img alt=\"No",
+      "date": "2026-12-15T22:27:05.000Z"
+    },
+    {
+      "title": "Gemini Decision 2",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 207 # Comments: 67",
+      "date": "2026-12-15T22:07:20.000Z"
+    },
+    {
+      "title": "The judgement bubble",
+      "link": "https://openai.com/index/the-judgement-bubble",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "date": "2026-12-14T20:00:00.000Z"
+      "blurb": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "date": "2026-12-15T18:00:00.000Z"
     },
     {
-      "title": "The AI clone economy",
-      "link": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
+      "title": "Dynamic Weird Machine Programming",
+      "link": "https://openai.com/index/dynamic-weird-machine-programming",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "date": "2026-12-15T18:00:00.000Z"
+    },
+    {
+      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
+      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 169 # Comments: 103",
+      "date": "2026-12-15T16:19:24.000Z"
+    },
+    {
+      "title": "Ask HN: How do I stop getting dumber",
+      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curious.</p> <p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p> <p>In an inte",
+      "date": "2026-12-15T15:58:40.000Z"
+    },
+    {
+      "title": "Go Contributions in the LLM Era",
+      "link": "https://go.dev/blog/llm-era",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 338 # Comments: 116",
+      "date": "2026-12-15T14:53:47.000Z"
+    },
+    {
+      "title": "AI taught robots to think. Now they need to learn to move.",
+      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
       "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New Jersey. I was…",
-      "date": "2026-12-14T18:07:49.000Z"
+      "blurb": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
+      "date": "2026-12-15T08:24:23.000Z"
     },
     {
-      "title": "Meet Skydive",
-      "link": "https://openai.com/index/meet-skydive",
+      "title": "How Meesho lets AI clear low-risk pull requests",
+      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "date": "2026-12-14T18:00:00.000Z"
-    },
-    {
-      "title": "Is insurance the answer?",
-      "link": "https://openai.com/index/is-insurance-the-answer",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "date": "2026-12-14T18:00:00.000Z"
-    },
-    {
-      "title": "Show HN: Grad – open-source post-training stack for developers",
-      "link": "https://github.com/gradiated/grad",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "for the last six months we've been training small open-weight models on anonymized llm traces from production environments, and they've been beating astra and fable on most narrowly scoped tasks we worked with.we'd already been reviewing traces every week for the last 2 years to improve ai features that we built, but it felt odd that the models we were using in production weren't learning from tha",
-      "date": "2026-12-14T17:25:06.000Z"
-    },
-    {
-      "title": "Gemini Agent",
-      "link": "https://gemini.google/overview/agent/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://gemini.google/overview/agent/ Comments URL: https://news.ycombinator.com/item?id=50893169 Points: 416 # Comments: 208",
-      "date": "2026-12-14T17:12:31.000Z"
-    },
-    {
-      "title": "Ask HN: How do you deal with AI anxiety?",
-      "link": "https://news.ycombinator.com/item?id=50890747",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "The last couple of years have been exhausting for me as I've been split between trying to convince myself that a big part of the AI hype is partly manufactured (a lot of astroturfing, lying by omission etc), since the investments are too big to fail and there's a lot of incentive to farm interactions online with it, and feeling like there's an actual massive job apocalypse coming soon as models be",
-      "date": "2026-12-14T14:50:12.000Z"
-    },
-    {
-      "title": "Pressure Mounts on Google to Allow Schools to Opt Out of AI Features",
-      "link": "https://www.edsurge.com/news/pressure-mounts-on-google-to-allow-schools-to-opt-out-of-ai-features",
-      "source": "EdSurge",
-      "tag": "education",
-      "blurb": "Over 50 educational organizations send a letter urging action, and a senator calls for a congressional inquiry.",
-      "date": "2026-12-14T00:00:00.000Z"
-    },
-    {
-      "title": "Parents Who Distrust AI in Classrooms Have a Point. Here’s the Bar Edtech Should Clear.",
-      "link": "https://www.edsurge.com/news/parents-who-distrust-ai-in-classrooms-have-a-point-heres-the-bar-edtech-should-clear",
-      "source": "EdSurge",
-      "tag": "education",
-      "blurb": "Vendors should have to prove their AI products improve learning, protect student data and leave teachers in charge.",
-      "date": "2026-12-14T00:00:00.000Z"
+      "blurb": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
+      "date": "2026-12-15T08:00:00.000Z"
     }
   ]
 }
