@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-16T02:32:34.548Z",
+  "generatedAt": "2026-12-16T17:29:24.499Z",
   "items": [
     {
-      "title": "Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)",
-      "link": "https://simonwillison.net/2026/Dec/15/fly-sprites-datasette-agent/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-15-fly-sprites\">Using Fly Sprites as a sandboxed code execution environment for Datasette Agent (Advent Day 15)</a></strong></p> <a href=\"https://fly.io/\">Fly.io</a> released <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a> today - the upgraded version of their Sprites sandboxing product, which I first wrote about <a href=\"https://simonwi",
-      "date": "2026-12-15T23:54:07.000Z"
-    },
-    {
-      "title": "datasette-agent-sandbox-sprites 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox-sprites/releases/tag/0.1a0\">datasette-agent-sandbox-sprites 0.1a0</a></p> <p>A new plugin for <a href=\"https://agent.datasette.io/\">Datasette Agent</a> that lets your agent sessions execute code in a sandbox powered by Fly's new <a href=\"https://fly.io/blog/sprites-2/\">Sprites 2.0</a>. See <a href=\"https://s",
-      "date": "2026-12-15T22:58:14.000Z"
-    },
-    {
-      "title": "datasette-agent-sandbox 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-agent-sandbox/releases/tag/0.1a0\">datasette-agent-sandbox 0.1a0</a></p> <p>An underlying abstraction that currently powers just <a href=\"https://simonwillison.net/2026/Dec/15/datasette-agent-sandbox-sprites/\">datasette-agent-sandbox-sprites</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette-agent\">dataset",
-      "date": "2026-12-15T22:50:58.000Z"
-    },
-    {
-      "title": "datasette-secrets 0.3a1",
-      "link": "https://simonwillison.net/2026/Dec/15/datasette-secrets/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-secrets/releases/tag/0.3a1\">datasette-secrets 0.3a1</a></p> <p>This plugin allows you to manage secrets (API keys and suchlike) directly in the Datasette instance, storing them as encrypted values in your <code>internal.db</code> database.</p> <p>The new release fixes one minor bug and upgrades the UI.</p> <p><img alt=\"No",
-      "date": "2026-12-15T22:27:05.000Z"
-    },
-    {
-      "title": "Gemini Decision 2",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "title": "Gemini Titanium",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "https://artificialanalysis.ai/evaluations/artificial-analysi... Comments URL: https://news.ycombinator.com/item?id=50911482 Points: 207 # Comments: 67",
-      "date": "2026-12-15T22:07:20.000Z"
+      "blurb": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 235 # Comments: 106",
+      "date": "2026-12-16T16:03:28.000Z"
     },
     {
-      "title": "The judgement bubble",
-      "link": "https://openai.com/index/the-judgement-bubble",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "date": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "Dynamic Weird Machine Programming",
-      "link": "https://openai.com/index/dynamic-weird-machine-programming",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "date": "2026-12-15T18:00:00.000Z"
-    },
-    {
-      "title": "The Anthropic and OpenAI SDKs blew up my Go binary size by 75 MB",
-      "link": "https://jo3-l.dev/posts/chonky-sdk/",
+      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://jo3-l.dev/posts/chonky-sdk/ Comments URL: https://news.ycombinator.com/item?id=50906767 Points: 169 # Comments: 103",
-      "date": "2026-12-15T16:19:24.000Z"
+      "blurb": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 191 # Comments: 51",
+      "date": "2026-12-16T15:54:59.000Z"
     },
     {
-      "title": "Ask HN: How do I stop getting dumber",
-      "link": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><a href=\"https://news.ycombinator.com/item?id=50906074#50906511\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=50906074\">Ask HN: How do I stop getting dumber</a> &mdash; Hacker News.</p><p>Stay curious.</p> <p>One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more).</p> <p>In an inte",
-      "date": "2026-12-15T15:58:40.000Z"
-    },
-    {
-      "title": "Go Contributions in the LLM Era",
-      "link": "https://go.dev/blog/llm-era",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://go.dev/blog/llm-era Comments URL: https://news.ycombinator.com/item?id=50905666 Points: 338 # Comments: 116",
-      "date": "2026-12-15T14:53:47.000Z"
-    },
-    {
-      "title": "AI taught robots to think. Now they need to learn to move.",
-      "link": "https://www.technologyreview.com/2026/12/15/1152972/robots-learn-to-move/",
+      "title": "Bots have taken over the internet. The data confirms it",
+      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
       "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "Today’s robots are great at planning, but they fail to execute these plans reliably or fast enough. No amount of semantic understanding, internet data, or videos of people doing tasks will solve that, and neither will watching a person. Each job has to be practiced on the robot’s own body. To understand why, look at…",
-      "date": "2026-12-15T08:24:23.000Z"
+      "blurb": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
+      "date": "2026-12-16T14:00:00.000Z"
     },
     {
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "link": "https://openai.com/business/customer-stories/meesho-code-review-codex",
+      "title": "Modernizing enterprise infrastructure for AI",
+      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
+      "date": "2026-12-16T13:30:00.000Z"
+    },
+    {
+      "title": "Making data security an advantage in the AI era",
+      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
+      "date": "2026-12-16T13:00:00.000Z"
+    },
+    {
+      "title": "datasette 1.0a49",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a49\">datasette 1.0a49</a></p> <p>I covered the biggest feature in this release in <a href=\"https://simonwillison.net/2026/Dec/14/refactoring-tables/\">this advent video</a> a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, refe",
+      "date": "2026-12-16T05:30:37.000Z"
+    },
+    {
+      "title": "AI attack tools are making margin calls on tech debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 408 # Comments: 251",
+      "date": "2026-12-16T03:26:39.000Z"
+    },
+    {
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "date": "2026-12-15T08:00:00.000Z"
+      "blurb": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "date": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
+      "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+      "source": "EdSurge",
+      "tag": "education",
+      "blurb": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
+      "date": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "date": "2026-12-16T00:00:00.000Z"
+    },
+    {
+      "title": "AI use is accelerating. So is the gap between companies.",
+      "link": "https://openai.com/index/enterprise-ai-in-2027",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+      "date": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "title": "Preserving human understanding in the age of superintelligence",
+      "link": "https://openai.com/index/preserving-human-understanding",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+      "date": "2026-12-14T12:00:00.000Z"
     }
   ]
 }
