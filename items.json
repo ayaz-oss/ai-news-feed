@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-16T17:29:24.499Z",
+  "generatedAt": "2026-12-17T13:39:07.932Z",
   "items": [
     {
-      "title": "Gemini Titanium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "date": "2026-12-17T09:40:09.000Z"
+    },
+    {
+      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
+      "link": "https://news.ycombinator.com/item?id=50933107",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/ Comments URL: https://news.ycombinator.com/item?id=50921547 Points: 235 # Comments: 106",
-      "date": "2026-12-16T16:03:28.000Z"
+      "blurb": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL: https://news.ycombinator.com",
+      "date": "2026-12-17T09:18:12.000Z"
     },
     {
-      "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "link": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-      "source": "Hacker News",
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "link": "https://openai.com/business/customer-stories/perfectted",
+      "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/ Comments URL: https://news.ycombinator.com/item?id=50921426 Points: 191 # Comments: 51",
-      "date": "2026-12-16T15:54:59.000Z"
+      "blurb": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "date": "2026-12-17T00:00:00.000Z"
     },
     {
-      "title": "Bots have taken over the internet. The data confirms it",
-      "link": "https://www.technologyreview.com/2026/12/16/1153039/bots-have-taken-over-the-internet-the-data-confirms-it/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "The internet has never been busier, but at the same time it feels awfully lonely out there. That might be because bots now outnumber humans for the first time. That’s the headline finding from the latest yearly review pulled together by the global internet company Cloudflare, a kind of Spotify Wrapped for the entire world’s…",
-      "date": "2026-12-16T14:00:00.000Z"
-    },
-    {
-      "title": "Modernizing enterprise infrastructure for AI",
-      "link": "https://www.technologyreview.com/2026/12/16/1148691/modernizing-enterprise-infrastructure-for-ai/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "For 15 years, cloud-first was the prevailing approach for enterprise IT. The presumption was that new workloads belonged in the cloud, unless there was a compelling exception. But today, IT leaders are reassessing that strategy, with many seeking to keep key business-critical systems closer to home. Gartner has named hybrid computing the top trend reshaping…",
-      "date": "2026-12-16T13:30:00.000Z"
-    },
-    {
-      "title": "Making data security an advantage in the AI era",
-      "link": "https://www.technologyreview.com/2026/12/16/1148156/making-data-security-an-advantage-in-the-ai-era/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "From accelerating analytics to training more capable models, artificial intelligence promises to help enterprises extract new value from their data. But as organizations look to expand their use of AI alongside looming post-quantum cryptography mandates, they face a fundamental challenge in how to make more data accessible without increasing the risk of exposing sensitive information.…",
-      "date": "2026-12-16T13:00:00.000Z"
-    },
-    {
-      "title": "datasette 1.0a49",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette/",
+      "title": "Datasette Enrichments (Datasette Advent Day 16)",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/datasette/releases/tag/1.0a49\">datasette 1.0a49</a></p> <p>I covered the biggest feature in this release in <a href=\"https://simonwillison.net/2026/Dec/14/refactoring-tables/\">this advent video</a> a couple of days ago: column extraction, allowing you to select one or more columns in a table and extract them out to another table, refe",
-      "date": "2026-12-16T05:30:37.000Z"
+      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p> Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p> <p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichmen",
+      "date": "2026-12-16T23:54:15.000Z"
     },
     {
-      "title": "AI attack tools are making margin calls on tech debt",
-      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "link": "https://wisdomtable.ai/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/ Comments URL: https://news.ycombinator.com/item?id=50914441 Points: 408 # Comments: 251",
-      "date": "2026-12-16T03:26:39.000Z"
+      "blurb": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aureliu",
+      "date": "2026-12-16T23:02:25.000Z"
     },
     {
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "link": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "source": "OpenAI News",
+      "title": "datasette-enrichments 0.7a0",
+      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
+      "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
-      "date": "2026-12-16T00:00:00.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0\">datasette-enrichments 0.7a0</a></p> <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.</p> <p>This new release of the base plugin upgrades enrichments for Dataset",
+      "date": "2026-12-16T22:37:40.000Z"
     },
     {
-      "title": "What AI Can’t Measure: Building Belonging in a New Kind of School",
-      "link": "https://www.edsurge.com/news/what-ai-cant-measure-building-belonging-in-a-new-kind-of-school",
+      "title": "xkcd 3338: Internet Friends",
+      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p> Today's xkcd is beautiful, and worth spending some time with (it's a long one). <p><small></small>Via <a href=\"https://lobste.rs/s/zxir67/internet_friends\">Lobste.rs</a></small></p> <p>Tags: <a href=\"https://simonwillison.net/tags/internet-history\">internet-history</a>, <a href=\"https://simonwillison.net/tags/",
+      "date": "2026-12-16T22:17:40.000Z"
+    },
+    {
+      "title": "Gemini Live 1 and Gemini Live Duplex 1",
+      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 335 # Comments: 122",
+      "date": "2026-12-16T20:07:25.000Z"
+    },
+    {
+      "title": "California Brown Pelican",
+      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><img src=\"https://static.inaturalist.org/photos/775173386/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173409/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173444/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173481/large.jpg\" alt=\"Ca",
+      "date": "2026-12-16T16:35:00.000Z"
+    },
+    {
+      "title": "AI undermines decades of research on effective problem solving",
+      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 544 # Comments: 227",
+      "date": "2026-12-16T16:23:17.000Z"
+    },
+    {
+      "title": "Allstate has been attacked almost continuously by AI tools",
+      "link": "https://www.allstate.com/serviceupdate",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 520 # Comments: 387",
+      "date": "2026-12-16T16:22:03.000Z"
+    },
+    {
+      "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
+      "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
       "source": "EdSurge",
       "tag": "education",
-      "blurb": "Preparing students for an AI-driven future requires prioritizing connection and community over metrics and proficiency.",
+      "blurb": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
       "date": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "title": "How Brex is testing Daybreak to speed up security reviews",
-      "link": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
-      "date": "2026-12-16T00:00:00.000Z"
-    },
-    {
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "link": "https://openai.com/index/enterprise-ai-in-2027",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "date": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "title": "Preserving human understanding in the age of superintelligence",
-      "link": "https://openai.com/index/preserving-human-understanding",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
-      "date": "2026-12-14T12:00:00.000Z"
     }
   ]
 }
