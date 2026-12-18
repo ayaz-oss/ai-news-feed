@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-17T13:39:07.932Z",
+  "generatedAt": "2026-12-18T13:12:31.524Z",
   "items": [
     {
-      "title": "These 10 charts show what changed in AI in 2026",
-      "link": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
-      "date": "2026-12-17T09:40:09.000Z"
-    },
-    {
-      "title": "Opus5.5 safeguards trigger when asking about Huawei GPU and local models",
-      "link": "https://news.ycombinator.com/item?id=50933107",
+      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "link": "https://hamel.dev/blog/posts/benchmarks/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already available.\"it flagged due to \"Frontier AI\" and sent me to opus5 Comments URL: https://news.ycombinator.com",
-      "date": "2026-12-17T09:18:12.000Z"
+      "blurb": "Article URL: https://hamel.dev/blog/posts/benchmarks/ Comments URL: https://news.ycombinator.com/item?id=50948647 Points: 167 # Comments: 66",
+      "date": "2026-12-18T08:44:07.000Z"
     },
     {
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "link": "https://openai.com/business/customer-stories/perfectted",
+      "title": "Quoting Hang Xu",
+      "link": "https://simonwillison.net/2026/Dec/18/hang-xu/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<blockquote cite=\"https://www.linkedin.com/posts/haxuco_the-biggest-mindset-shift-ive-seen-with-share-7336093182977318913-TMV8/\"><p>Unlike previous methods of building products from simple MVPs to big and complex products, Al design tools go broad and complex first, thus requiring the designer to actively scale it back down. [...]</p> <p><img alt=\"Meme comparing three software development approach",
+      "date": "2026-12-18T08:03:51.000Z"
+    },
+    {
+      "title": "llm-openai-via-codex 0.1a1",
+      "link": "https://simonwillison.net/2026/Dec/18/llm-openai-via-codex/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-openai-via-codex/releases/tag/0.1a1\">llm-openai-via-codex 0.1a1</a></p> <p>I fixed this plugin for compatibility with the latest LLM releases. It uses your existing OpenAI Codex/ChatGPT session to provide access to models that are then billed to your existing subscription.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/opena",
+      "date": "2026-12-18T07:10:13.000Z"
+    },
+    {
+      "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+      "link": "https://github.com/web-casa/divemakeup",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://github.com/web-casa/divemakeup Comments URL: https://news.ycombinator.com/item?id=50947359 Points: 159 # Comments: 77",
+      "date": "2026-12-18T05:30:04.000Z"
+    },
+    {
+      "title": "Quoting Gilad Edelman",
+      "link": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<blockquote cite=\"https://www.theatlantic.com/ideas/2026/12/pangram-ai-literature-denial/689790/\"><p>The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their",
+      "date": "2026-12-18T00:27:27.000Z"
+    },
+    {
+      "title": "Pangram Bounty Claimed",
+      "link": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.pangram.com/blog/false-positive-bounty-update-2026 Comments URL: https://news.ycombinator.com/item?id=50944080 Points: 251 # Comments: 195",
+      "date": "2026-12-17T22:46:08.000Z"
+    },
+    {
+      "title": "UK mountains in the Grand Canyon",
+      "link": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Tool:</strong> <a href=\"https://tools.simonwillison.net/fits-in-grand-canyon\">UK mountains in the Grand Canyon</a></p> <p>When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the <a href=\"https://en.wikipedia.org/wiki/Brecon_Beacons\">Brecon Beacons</a> in Wales - the largest mountain range near where I gr",
+      "date": "2026-12-17T22:32:19.000Z"
+    },
+    {
+      "title": "Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)",
+      "link": "https://simonwillison.net/2026/Dec/17/datasette-paper/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-17-datasette-paper\">Datasette Paper, collaborative markdown documents inside of Datasette (Datasette Advent Day 17)</a></strong></p> Today's <a href=\"https://datasette.io/advent\">Datasette Advent</a> video is the first by a guest presenter: frequent collaborator <a href=\"https://alexgarcia.xyz\">Alex Garcia</a> demonstrates his collaborative docum",
+      "date": "2026-12-17T21:14:21.000Z"
+    },
+    {
+      "title": "Virtual Reality Program Trains K–12 Teachers on Immersive Technology",
+      "link": "https://edtechmagazine.com/k12/article/2026/12/virtual-reality-program-trains-k-12-teachers-immersive-technology",
+      "source": "EdTech K-12",
+      "tag": "education",
+      "blurb": "Funded by a grant from Meta’s Los Lunas Data Center, New Mexico State University Global Campus launched \"VR Readiness for K–12 Educators\" in August 2026. The self-paced online courses teach K–12 teachers how to use immersive technologies in the classroom, with lessons on instructional design, implementation and real-world applications that support student engagement and learning. “We want educator",
+      "date": "2026-12-17T18:08:09.000Z"
+    },
+    {
+      "title": "1Password autofill leaked name, email and partial card numbers",
+      "link": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.terra.security/blog/1leak-1password-autofill-leak Comments URL: https://news.ycombinator.com/item?id=50939439 Points: 506 # Comments: 246",
+      "date": "2026-12-17T17:43:42.000Z"
+    },
+    {
+      "title": "Claude Conjectures",
+      "link": "https://www.anthropic.com/conjectures",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.anthropic.com/conjectures Comments URL: https://news.ycombinator.com/item?id=50938868 Points: 622 # Comments: 371",
+      "date": "2026-12-17T17:05:34.000Z"
+    },
+    {
+      "title": "Global post-election report",
+      "link": "https://openai.com/index/global-post-election-report",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "date": "2026-12-17T00:00:00.000Z"
-    },
-    {
-      "title": "Datasette Enrichments (Datasette Advent Day 16)",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://www.youtube.com/watch?v=WpLscCvXOCg\">Datasette Enrichments (Datasette Advent Day 16)</a></strong></p> Datasette Enrichments provides a way to apply row-by-row transformations to a table, for things like Geocoding or extracting data using regular expressions.</p> <p>The latest release adds support for Datasette Agent, so your agent can now suggest and configure enrichmen",
-      "date": "2026-12-16T23:54:15.000Z"
-    },
-    {
-      "title": "Show HN: I'm 80 and built a wisdom playground with AI",
-      "link": "https://wisdomtable.ai/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Hi HN. I'm 80. Over a long life I've been a tailor, co-founded The Farm community in Tennessee and The Book Publishing Company, and spent six decades practicing Zen in Suzuki Roshi's lineage. I'm not a programmer. I built this over a few months on my iPad, by talking it through with Claude.The idea is simple: bring a real question, choose up to ten voices from 79 (the Buddha, Jesus, Marcus Aureliu",
-      "date": "2026-12-16T23:02:25.000Z"
-    },
-    {
-      "title": "datasette-enrichments 0.7a0",
-      "link": "https://simonwillison.net/2026/Dec/16/datasette-enrichments/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-enrichments/releases/tag/0.7a0\">datasette-enrichments 0.7a0</a></p> <p>Datasette Enrichments provides a platform for enriching tables in Datasette - by performing actions that work against every row in a table or filtered table, such as geocoding.</p> <p>This new release of the base plugin upgrades enrichments for Dataset",
-      "date": "2026-12-16T22:37:40.000Z"
-    },
-    {
-      "title": "xkcd 3338: Internet Friends",
-      "link": "https://simonwillison.net/2026/Dec/16/xkcd-3338-internet-friends/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://xkcd.com/3338/\">xkcd 3338: Internet Friends</a></strong></p> Today's xkcd is beautiful, and worth spending some time with (it's a long one). <p><small></small>Via <a href=\"https://lobste.rs/s/zxir67/internet_friends\">Lobste.rs</a></small></p> <p>Tags: <a href=\"https://simonwillison.net/tags/internet-history\">internet-history</a>, <a href=\"https://simonwillison.net/tags/",
-      "date": "2026-12-16T22:17:40.000Z"
-    },
-    {
-      "title": "Gemini Live 1 and Gemini Live Duplex 1",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/ Comments URL: https://news.ycombinator.com/item?id=50925298 Points: 335 # Comments: 122",
-      "date": "2026-12-16T20:07:25.000Z"
-    },
-    {
-      "title": "California Brown Pelican",
-      "link": "https://simonwillison.net/2026/Dec/16/sighting-420517649/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><img src=\"https://static.inaturalist.org/photos/775173386/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173409/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173444/large.jpg\" alt=\"California Brown Pelican\"></p><p><img src=\"https://static.inaturalist.org/photos/775173481/large.jpg\" alt=\"Ca",
-      "date": "2026-12-16T16:35:00.000Z"
-    },
-    {
-      "title": "AI undermines decades of research on effective problem solving",
-      "link": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.fast.ai/posts/2026-12-09-problem-finding/ Comments URL: https://news.ycombinator.com/item?id=50921804 Points: 544 # Comments: 227",
-      "date": "2026-12-16T16:23:17.000Z"
-    },
-    {
-      "title": "Allstate has been attacked almost continuously by AI tools",
-      "link": "https://www.allstate.com/serviceupdate",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.allstate.com/serviceupdate Comments URL: https://news.ycombinator.com/item?id=50921788 Points: 520 # Comments: 387",
-      "date": "2026-12-16T16:22:03.000Z"
-    },
-    {
-      "title": "Google Reverses Course and Will Allow Schools to Separate AI from Search",
-      "link": "https://www.edsurge.com/news/google-reverses-course-and-will-allow-schools-to-separate-ai-from-search",
-      "source": "EdSurge",
-      "tag": "education",
-      "blurb": "The tech giant will change its policy, and pay $1 billion, as part of a settlement agreement with the FTC over its handling of AI features on ...",
-      "date": "2026-12-16T00:00:00.000Z"
+      "blurb": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "date": "2026-12-17T17:00:00.000Z"
     }
   ]
 }
