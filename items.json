@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-19T12:39:30.428Z",
+  "generatedAt": "2026-12-20T12:45:21.044Z",
   "items": [
     {
-      "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
-      "link": "https://news.ycombinator.com/item?id=50962809",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and refused to provide a secure KYC upload link. After I submitted the ID and bank card photos - matching",
-      "date": "2026-12-19T08:04:59.000Z"
-    },
-    {
-      "title": "Ask HN: How can one help improve open models?",
-      "link": "https://news.ycombinator.com/item?id=50960937",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models? Comments URL: https://news.ycombinator.com/item?id=50960937 Points: 292 # Comments: 94",
-      "date": "2026-12-19T03:07:18.000Z"
-    },
-    {
-      "title": "Expanding our safeguards on AI research",
-      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.anthropic.com/news/expanding-safeguards-ai-research Comments URL: https://news.ycombinator.com/item?id=50960304 Points: 571 # Comments: 597",
-      "date": "2026-12-19T01:45:19.000Z"
-    },
-    {
-      "title": "Three bugs in Anthropic's verified Rattle parser",
-      "link": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://modulovalue.com/blog/bugs-in-a-verified-parser/ Comments URL: https://news.ycombinator.com/item?id=50958822 Points: 495 # Comments: 125",
-      "date": "2026-12-18T23:17:24.000Z"
-    },
-    {
-      "title": "Search open data portals and import data into Datasette (Datasette Advent Day 18)",
-      "link": "https://simonwillison.net/2026/Dec/18/search-open-data-portals/",
+      "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+      "link": "https://simonwillison.net/2026/Dec/19/datasette-io/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-18-search-open-data-portals\">Search open data portals and import data into Datasette (Datasette Advent Day 18)</a></strong></p> Two new plugins for Datasette Advent today:</p> <ul> <li><a href=\"https://github.com/datasette/datasette-import-from-url\">datasette-import-from-url</a> provides a UI for pasting in a URL to CSV, TSV, and JSON data to imp",
-      "date": "2026-12-18T21:31:00.000Z"
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-19-how-datasette-io-works\">How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)</a></strong></p> A behind-the-scenes look at how <a href=\"https://datasette.io/\">datasette.io</a> runs on top of Datasette, how the new <a href=\"https://datasette.io/advent\">Advent calendar</a> works, and how the video tra",
+      "date": "2026-12-19T23:56:01.000Z"
     },
     {
-      "title": "datasette-import-from-url 0.1a1",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-import-from-url/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-import-from-url/releases/tag/0.1a1\">datasette-import-from-url 0.1a1</a></p> <p>The other of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "date": "2026-12-18T19:58:31.000Z"
-    },
-    {
-      "title": "datasette-open-data-search 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-open-data-search/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-open-data-search/releases/tag/0.1a0\">datasette-open-data-search 0.1a0</a></p> <p>One of the two new plugins demonstrated in <a href=\"https://simonwillison.net/2026/Dec/18/search-open-data-portals/\">today's advent video</a>.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/datasette\">datasette</a></p>",
-      "date": "2026-12-18T19:54:46.000Z"
-    },
-    {
-      "title": "ijson-pyodide 3.6.0.post1",
-      "link": "https://simonwillison.net/2026/Dec/18/ijson-pyodide/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/ijson-pyodide/releases/tag/3.6.0.post1\">ijson-pyodide 3.6.0.post1</a></p> <p>See alse <a href=\"https://simonwillison.net/2026/Dec/17/re2-pyodide/\">re2-pyodide</a> the other day - the <a href=\"https://github.com/ICRAR/ijson\">ijson</a> Python streaming JSON parser library doesn't yet have a WebAssembly/Pyodide wheel on PyPI, so I've pub",
-      "date": "2026-12-18T17:30:39.000Z"
-    },
-    {
-      "title": "Gemini Helium",
-      "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "title": "Don't pay Claude API rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/ Comments URL: https://news.ycombinator.com/item?id=50953587 Points: 731 # Comments: 600",
-      "date": "2026-12-18T16:33:12.000Z"
+      "blurb": "Article URL: https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html Comments URL: https://news.ycombinator.com/item?id=50971112 Points: 818 # Comments: 384",
+      "date": "2026-12-19T22:47:07.000Z"
     },
     {
-      "title": "Anthropic's Rattle Language",
-      "link": "https://github.com/anthropics/rattle",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://github.com/anthropics/rattle Comments URL: https://news.ycombinator.com/item?id=50953345 Points: 697 # Comments: 400",
-      "date": "2026-12-18T16:15:01.000Z"
-    },
-    {
-      "title": "GPT‑Live‑1.2 with full-duplex video",
-      "link": "https://openai.com/index/introducing-gpt-live-1-2/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://openai.com/index/introducing-gpt-live-1-2/ Comments URL: https://news.ycombinator.com/item?id=50953208 Points: 447 # Comments: 201",
-      "date": "2026-12-18T16:04:39.000Z"
-    },
-    {
-      "title": "datasette-unsafe-root-for-all 0.1a0",
-      "link": "https://simonwillison.net/2026/Dec/18/datasette-unsafe-root-for-all/",
+      "title": "Quoting Maciej Cegłowski",
+      "link": "https://simonwillison.net/2026/Dec/19/maciej-ceglowski/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-unsafe-root-for-all/releases/tag/0.1a0\">datasette-unsafe-root-for-all 0.1a0</a></p> <p>A really simple Datasette plugin - here's the full implementation:</p> <pre><span class=\"pl-k\">from</span> <span class=\"pl-s1\">datasette</span> <span class=\"pl-k\">import</span> <span class=\"pl-s1\">hookimpl</span> <span class=\"pl-en\">@<s",
-      "date": "2026-12-18T15:33:37.000Z"
+      "blurb": "<blockquote cite=\"https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm\"><p>There was a sharp divide between participants who used AI coding assistants in their work, and those who had only interacted with them in text. Anyone who wrote code or massaged data with AI help was completely persuaded that AI was a transformative technology, while participants in the humanities and social scie",
+      "date": "2026-12-19T21:53:24.000Z"
+    },
+    {
+      "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "link": "https://github.com/the-shop/mitnc",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://github.com/the-shop/mitnc Comments URL: https://news.ycombinator.com/item?id=50966598 Points: 1965 # Comments: 457",
+      "date": "2026-12-19T16:14:51.000Z"
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "link": "https://twitter.com/mark_k/status/2134189805395120497",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "See also https://twitter.com/ylecun/status/2134295429923676256 Comments URL: https://news.ycombinator.com/item?id=50965083 Points: 2540 # Comments: 860",
+      "date": "2026-12-19T14:06:24.000Z"
+    },
+    {
+      "title": "City Wikis could make the internet kinda fun again",
+      "link": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again Comments URL: https://news.ycombinator.com/item?id=50955613 Points: 305 # Comments: 105",
+      "date": "2026-12-18T18:47:10.000Z"
+    },
+    {
+      "title": "Notes from atop the A.I. summit",
+      "link": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm Comments URL: https://news.ycombinator.com/item?id=50951469 Points: 294 # Comments: 196",
+      "date": "2026-12-18T13:52:39.000Z"
+    },
+    {
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "link": "https://openai.com/index/human-oversight-of-ai-research",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "date": "2026-12-18T11:30:00.000Z"
+    },
+    {
+      "title": "How we built Intelligent UI in ChatGPT",
+      "link": "https://openai.com/index/how-we-built-intelligent-ui",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "date": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "link": "https://openai.com/index/introducing-gpt-live-1-2",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "date": "2026-12-18T08:00:00.000Z"
+    },
+    {
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "link": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "date": "2026-12-18T00:00:00.000Z"
+    },
+    {
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "link": "https://openai.com/business/customer-stories/qodo",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "date": "2026-12-18T00:00:00.000Z"
     }
   ]
 }
