@@ -1,101 +1,101 @@
 {
-  "generatedAt": "2026-12-22T14:29:18.630Z",
+  "generatedAt": "2026-12-23T14:12:44.582Z",
   "items": [
     {
-      "title": "AI in science: 5 existential questions, answered",
-      "link": "https://www.technologyreview.com/2026/12/22/1151371/ai-science-5-existential-questions-answered/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "The first robot designed to perform scientific research all on its own was called Adam. Not exactly an android with a fig leaf, it had three mechanical arms, a centrifuge, and an AI brain loaded with scientific facts. Back in the mid-aughts, asked to study unknown facets of yeast genetics, Adam performed admirably: It generated…",
-      "date": "2026-12-22T10:00:00.000Z"
-    },
-    {
-      "title": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "link": "https://news.ycombinator.com/item?id=51004044",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Just to filter AI-related discussions off and go back to the variety we used to enjoy on this site. Comments URL: https://news.ycombinator.com/item?id=51004044 Points: 709 # Comments: 315",
-      "date": "2026-12-22T09:36:14.000Z"
-    },
-    {
-      "title": "I'm canceling my Anthropic Max subscription",
-      "link": "https://news.ycombinator.com/item?id=51002983",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "In light of Anthropic’s recent restrictions on mathematics, research, biology, and security, I’ve decided I can no longer contribute to its revenue. Comments URL: https://news.ycombinator.com/item?id=51002983 Points: 776 # Comments: 192",
-      "date": "2026-12-22T07:34:38.000Z"
-    },
-    {
-      "title": "Ask HN: Where did you move to from Claude Code",
-      "link": "https://news.ycombinator.com/item?id=51002896",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "For the past year I’ve been paying Anthropic for a max subscription, and was very happy with the results.With the recent guardrails changes, I no longer trust the model to write secure code.Where did you move your agentic coding to? Do you pay subscription or per token? What harness do you use?Thanks! Comments URL: https://news.ycombinator.com/item?id=51002896 Points: 697 # Comments: 308",
-      "date": "2026-12-22T07:21:28.000Z"
-    },
-    {
-      "title": "Claude won't finish an XSS audit on my own website without “Defense Access”",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27 Comments URL: https://news.ycombinator.com/item?id=51002442 Points: 1118 # Comments: 291",
-      "date": "2026-12-22T06:05:14.000Z"
-    },
-    {
-      "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
-      "link": "https://news.ycombinator.com/item?id=51000903",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914\"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 642 # Comments: 97",
-      "date": "2026-12-22T02:25:42.000Z"
-    },
-    {
-      "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
-      "link": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://mutable.cc/blog/deepseek-is-crushing-anthropic/ Comments URL: https://news.ycombinator.com/item?id=51000839 Points: 900 # Comments: 450",
-      "date": "2026-12-22T02:18:16.000Z"
-    },
-    {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://simonwillison.net/2026/Dec/21/claude-5-6/ Comments URL: https://news.ycombinator.com/item?id=50999634 Points: 582 # Comments: 90",
-      "date": "2026-12-22T00:09:39.000Z"
-    },
-    {
-      "title": "Quoting Artificial Analysis",
-      "link": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "title": "Quoting Boris Cherny",
+      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and ",
-      "date": "2026-12-21T23:59:32.000Z"
+      "blurb": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p> <p>",
+      "date": "2026-12-23T10:29:47.000Z"
     },
     {
-      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-      "link": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset for Anthropic subscribers to use during t",
-      "date": "2026-12-21T23:47:39.000Z"
-    },
-    {
-      "title": "Apple Container (2025)",
-      "link": "https://github.com/apple/container",
+      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+      "link": "https://news.ycombinator.com/item?id=51020354",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://github.com/apple/container Comments URL: https://news.ycombinator.com/item?id=50999318 Points: 242 # Comments: 57",
-      "date": "2026-12-21T23:42:42.000Z"
+      "blurb": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything a",
+      "date": "2026-12-23T08:57:45.000Z"
     },
     {
-      "title": "Datasette Files (Datasette Advent Day 21)",
-      "link": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "title": "Tell HN: Claude Is Stopping My Everything",
+      "link": "https://news.ycombinator.com/item?id=51019938",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.There's",
+      "date": "2026-12-23T08:07:08.000Z"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sentence had been removed.https://web.archive.org/web/20261215162727/https://www.cloud...Does anyone kno",
+      "date": "2026-12-23T00:28:03.000Z"
+    },
+    {
+      "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
+      "link": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
+      "source": "EdSurge",
+      "tag": "education",
+      "blurb": "",
+      "date": "2026-12-23T00:00:00.000Z"
+    },
+    {
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p> <a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin that adds file storage and management to Datasette.</p> <p>File content is stored in a BLOB table, on the filesystem, or in object storage using plugins like <a href=\"https://github.",
-      "date": "2026-12-21T20:27:51.000Z"
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasett",
+      "date": "2026-12-22T23:58:27.000Z"
+    },
+    {
+      "title": "datasette-export-database 0.3a3",
+      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li> </ul> </blockquote> <p>Spotted by Claude Opu",
+      "date": "2026-12-22T23:57:20.000Z"
+    },
+    {
+      "title": "llm-anthropic 0.32",
+      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://sim",
+      "date": "2026-12-22T23:53:09.000Z"
+    },
+    {
+      "title": "asgi-gzip 0.4",
+      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catche",
+      "date": "2026-12-22T23:49:26.000Z"
+    },
+    {
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "date": "2026-12-22T19:00:00.000Z"
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "date": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "title": "Opening an OpenAI Office in Canada",
+      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "date": "2026-12-22T00:00:00.000Z"
     }
   ]
 }
