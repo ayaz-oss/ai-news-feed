@@ -1,101 +1,93 @@
 {
-  "generatedAt": "2026-12-23T14:12:44.582Z",
+  "generatedAt": "2026-12-24T14:14:51.961Z",
   "items": [
     {
-      "title": "Quoting Boris Cherny",
-      "link": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 339 # Comments: 211",
+      "date": "2026-12-24T11:33:09.000Z"
+    },
+    {
+      "title": "AI is giving people an extreme case of future shock",
+      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+      "date": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "title": "Datasette Edit (Datasette Advent Day 23)",
+      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a line by hand in over a year. [...]</p> <p>",
-      "date": "2026-12-23T10:29:47.000Z"
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p> Datasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p> <p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette L",
+      "date": "2026-12-23T23:55:15.000Z"
     },
     {
-      "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
-      "link": "https://news.ycombinator.com/item?id=51020354",
+      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything.AI will become the OS, and the OS will become an AI model that speaks machine language on one side and human language on the other side. It'll be more than just the everything a",
-      "date": "2026-12-23T08:57:45.000Z"
+      "blurb": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 545 # Comments: 264",
+      "date": "2026-12-23T23:53:32.000Z"
     },
     {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "link": "https://news.ycombinator.com/item?id=51019938",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier.I have a protocol that I've developed. I have a board that I've developed. Claude will no longer allow me, as the developer of my protocol to fuzz my protocol, my board, across all models.There's",
-      "date": "2026-12-23T08:07:08.000Z"
+      "blurb": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 461 # Comments: 216",
+      "date": "2026-12-23T17:46:50.000Z"
     },
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "On December 8, the page said:> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.https://web.archive.org/web/20261208220914/https://www.cloud...By December 15 (the next archive.org snapshot), that sentence had been removed.https://web.archive.org/web/20261215162727/https://www.cloud...Does anyone kno",
-      "date": "2026-12-23T00:28:03.000Z"
-    },
-    {
-      "title": "Why an AI-Infused Curriculum Won’t Help Most Students",
-      "link": "https://www.edsurge.com/news/why-an-ai-infused-curriculum-wont-help-most-students",
-      "source": "EdSurge",
+      "title": "A Practical Guide to Retaining K–12 IT Talent",
+      "link": "https://edtechmagazine.com/k12/article/2026/12/practical-guide-retaining-k-12-it-talent",
+      "source": "EdTech K-12",
       "tag": "education",
-      "blurb": "",
+      "blurb": "In the past decade, the work of a K–12 IT professional has increased exponentially. Technology is now critical to virtually every district department. Experienced staffers are extremely valuable in school districts, where long-tenured team members carry institutional knowledge that can lend itself to better strategic planning. But retaining talented IT professionals is getting harder for K–12 dist",
+      "date": "2026-12-23T17:24:52.000Z"
+    },
+    {
+      "title": "See the data behind our investigation of deaths at the border",
+      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+      "date": "2026-12-23T17:00:00.000Z"
+    },
+    {
+      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
+      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
+      "source": "MIT Tech Review",
+      "tag": "dev",
+      "blurb": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
+      "date": "2026-12-23T17:00:00.000Z"
+    },
+    {
+      "title": "Animating worlds",
+      "link": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI News",
+      "tag": "dev",
+      "blurb": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
       "date": "2026-12-23T00:00:00.000Z"
     },
     {
-      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
-      "link": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a href=\"https://www.youtube.com/watch?v=37mhB09h6E4\">today's Datasett",
-      "date": "2026-12-22T23:58:27.000Z"
-    },
-    {
-      "title": "datasette-export-database 0.3a3",
-      "link": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li> </ul> </blockquote> <p>Spotted by Claude Opu",
-      "date": "2026-12-22T23:57:20.000Z"
-    },
-    {
-      "title": "llm-anthropic 0.32",
-      "link": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a href=\"https://simonwillison.net/tags/llm\">llm</a>, <a href=\"https://sim",
-      "date": "2026-12-22T23:53:09.000Z"
-    },
-    {
-      "title": "asgi-gzip 0.4",
-      "link": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes in that library.</p> <p>This release catche",
-      "date": "2026-12-22T23:49:26.000Z"
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "link": "https://openai.com/index/chatgpt-financial-services-updates",
+      "title": "A Sonnet for Another Machine",
+      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "source": "OpenAI News",
       "tag": "dev",
-      "blurb": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "date": "2026-12-22T19:00:00.000Z"
+      "blurb": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "date": "2026-12-23T00:00:00.000Z"
     },
     {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update",
-      "source": "OpenAI News",
+      "title": "Why biologists sense an AI reckoning ahead",
+      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+      "source": "MIT Tech Review",
       "tag": "dev",
-      "blurb": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "date": "2026-12-22T12:00:00.000Z"
-    },
-    {
-      "title": "Opening an OpenAI Office in Canada",
-      "link": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
-      "date": "2026-12-22T00:00:00.000Z"
+      "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+      "date": "2026-12-21T19:26:41.000Z"
     }
   ]
 }
