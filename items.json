@@ -1,93 +1,45 @@
 {
-  "generatedAt": "2026-12-24T14:14:51.961Z",
+  "generatedAt": "2026-12-25T14:11:56.066Z",
   "items": [
     {
-      "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "link": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda Comments URL: https://news.ycombinator.com/item?id=51036170 Points: 339 # Comments: 211",
-      "date": "2026-12-24T11:33:09.000Z"
-    },
-    {
-      "title": "AI is giving people an extreme case of future shock",
-      "link": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
-      "date": "2026-12-24T10:00:00.000Z"
-    },
-    {
-      "title": "Datasette Edit (Datasette Advent Day 23)",
-      "link": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p> Datasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p> <p>Datasette Edit evolved from <a href=\"https://lite.datasette.io/\">Datasette L",
-      "date": "2026-12-23T23:55:15.000Z"
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.<",
+      "date": "2026-12-25T11:31:54.000Z"
     },
     {
-      "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
-      "link": "https://micjm.com/blog/opus-5.6-most-condescending/",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p> <a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p> <p>In today's <a href=\"https://simonwi",
+      "date": "2026-12-24T22:58:15.000Z"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://micjm.com/blog/opus-5.6-most-condescending/ Comments URL: https://news.ycombinator.com/item?id=51030873 Points: 545 # Comments: 264",
-      "date": "2026-12-23T23:53:32.000Z"
+      "blurb": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 380 # Comments: 107",
+      "date": "2026-12-24T21:42:31.000Z"
     },
     {
-      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "link": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "title": "The IBM mainframe: How it runs and why it survives (2023)",
+      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 461 # Comments: 216",
-      "date": "2026-12-23T17:46:50.000Z"
+      "blurb": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 208 # Comments: 100",
+      "date": "2026-12-24T03:58:11.000Z"
     },
     {
-      "title": "A Practical Guide to Retaining K–12 IT Talent",
-      "link": "https://edtechmagazine.com/k12/article/2026/12/practical-guide-retaining-k-12-it-talent",
-      "source": "EdTech K-12",
-      "tag": "education",
-      "blurb": "In the past decade, the work of a K–12 IT professional has increased exponentially. Technology is now critical to virtually every district department. Experienced staffers are extremely valuable in school districts, where long-tenured team members carry institutional knowledge that can lend itself to better strategic planning. But retaining talented IT professionals is getting harder for K–12 dist",
-      "date": "2026-12-23T17:24:52.000Z"
-    },
-    {
-      "title": "See the data behind our investigation of deaths at the border",
-      "link": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
-      "source": "MIT Tech Review",
+      "title": "Open-source AI backers are organizing for a Washington fight",
+      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+      "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
-      "date": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "title": "Federal surveillance video could reveal the truth about border deaths. But local investigators don’t see it.",
-      "link": "https://www.technologyreview.com/2026/12/23/1154786/when-migrants-die-near-the-border-federal-surveillance-could-reveal-how-and-who-was-responsible-but-local-investigators-never-find-out/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "After his son’s death, Armando Ramírez received a call from the San Diego County Medical Examiner’s Office. The investigator on the phone walked Ramírez through the results of the autopsy. Ramírez knew his son Edson had crossed the US-Mexico border on foot in September 2022, that Border Patrol agents had found his body in the…",
-      "date": "2026-12-23T17:00:00.000Z"
-    },
-    {
-      "title": "Animating worlds",
-      "link": "https://openai.com/index/animating-worlds",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
-      "date": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "link": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "source": "OpenAI News",
-      "tag": "dev",
-      "blurb": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "date": "2026-12-23T00:00:00.000Z"
-    },
-    {
-      "title": "Why biologists sense an AI reckoning ahead",
-      "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
-      "source": "MIT Tech Review",
-      "tag": "dev",
-      "blurb": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
-      "date": "2026-12-21T19:26:41.000Z"
+      "blurb": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1733 # Comments: 616",
+      "date": "2026-12-23T19:17:45.000Z"
     }
   ]
 }
