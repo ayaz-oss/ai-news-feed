@@ -1,45 +1,61 @@
 {
-  "generatedAt": "2026-12-25T14:11:56.066Z",
+  "generatedAt": "2026-12-26T13:37:01.779Z",
   "items": [
     {
-      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
-      "link": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "title": "Quoting Sholto Douglas, Anthropic",
+      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions, and a little bit of help from Claude Code.<",
-      "date": "2026-12-25T11:31:54.000Z"
+      "blurb": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-",
+      "date": "2026-12-26T05:10:47.000Z"
     },
     {
-      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
-      "link": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 203 # Comments: 128",
+      "date": "2026-12-25T20:26:59.000Z"
+    },
+    {
+      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
+      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 194 # Comments: 27",
+      "date": "2026-12-25T18:32:19.000Z"
+    },
+    {
+      "title": "Pelican brass band Christmas carols",
+      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p> <a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs Bluesky.</p> <p>In today's <a href=\"https://simonwi",
-      "date": "2026-12-24T22:58:15.000Z"
+      "blurb": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican ca",
+      "date": "2026-12-25T15:45:33.000Z"
     },
     {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "link": "https://calif.io/research/airdrop",
+      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
+      "link": "https://news.ycombinator.com/item?id=51050528",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://calif.io/research/airdrop Comments URL: https://news.ycombinator.com/item?id=51043148 Points: 380 # Comments: 107",
-      "date": "2026-12-24T21:42:31.000Z"
+      "blurb": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training)Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings.Q: If I opt out, can they still use my traces to build RL environments to solve problems th",
+      "date": "2026-12-25T15:34:21.000Z"
     },
     {
-      "title": "The IBM mainframe: How it runs and why it survives (2023)",
-      "link": "https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/",
+      "title": "The Grug Brained Developer (2022)",
+      "link": "https://grugbrain.dev/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://arstechnica.com/information-technology/2023/07/the-ibm-mainframe-how-it-runs-and-why-it-survives/ Comments URL: https://news.ycombinator.com/item?id=51032936 Points: 208 # Comments: 100",
-      "date": "2026-12-24T03:58:11.000Z"
+      "blurb": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 691 # Comments: 212",
+      "date": "2026-12-25T13:35:44.000Z"
     },
     {
-      "title": "Open-source AI backers are organizing for a Washington fight",
-      "link": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-      "source": "Hacker News",
+      "title": "datasette-sparklines 0.1",
+      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "Article URL: https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight Comments URL: https://news.ycombinator.com/item?id=51027595 Points: 1733 # Comments: 616",
-      "date": "2026-12-23T19:17:45.000Z"
+      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p> <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p> <p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.ne",
+      "date": "2026-12-25T08:57:27.000Z"
     }
   ]
 }
