@@ -1,61 +1,53 @@
 {
-  "generatedAt": "2026-12-26T13:37:01.779Z",
+  "generatedAt": "2026-12-27T13:50:15.567Z",
   "items": [
     {
-      "title": "Quoting Sholto Douglas, Anthropic",
-      "link": "https://simonwillison.net/2026/Dec/26/sholto-douglas/",
+      "title": "Publishing Git repos with a static site generator",
+      "link": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a href=\"https://metr.org/blog/2026-12-22-anthropic-alignment-assessment/#agent-ensembles-act-paranoid-about-rules-",
-      "date": "2026-12-26T05:10:47.000Z"
+      "blurb": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a href=\"https://git-scm.com/book/en/v2/Git-Internals-Transfer-Protocols#_the_dumb_pr",
+      "date": "2026-12-27T12:25:25.000Z"
     },
     {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "link": "https://github.com/daedlock/hyperbox",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://github.com/daedlock/hyperbox Comments URL: https://news.ycombinator.com/item?id=51053511 Points: 203 # Comments: 128",
-      "date": "2026-12-25T20:26:59.000Z"
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "link": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "https://www.space.com/space-exploration/international-space-... Comments URL: https://news.ycombinator.com/item?id=51052363 Points: 194 # Comments: 27",
-      "date": "2026-12-25T18:32:19.000Z"
-    },
-    {
-      "title": "Pelican brass band Christmas carols",
-      "link": "https://simonwillison.net/2026/Dec/25/pelican-brass-band/",
+      "title": "Endings and Beginnings",
+      "link": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p>For Christmas Day, I had Claude (Opus 5.6) create this <a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\">animated scene</a> of a pelican brass band performing classic Christmas carols to an audience of lollipopping harbor seals.</p> <p><a href=\"https://static.simonwillison.net/static/2026/pelican-carols/index.html\"><img alt=\"Screenshot of an interactive Pelican ca",
-      "date": "2026-12-25T15:45:33.000Z"
+      "blurb": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience a",
+      "date": "2026-12-27T11:54:04.000Z"
     },
     {
-      "title": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?",
-      "link": "https://news.ycombinator.com/item?id=51050528",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Just read through Anthropic’s privacy policyhttps://www.anthropic.com/legal/privacySection 10 says about my inputs and outputs: To improve the Services and conduct research (excluding model training)Section 2 says: ...to train and improve Anthropic AI models, unless you opt out through your account settings.Q: If I opt out, can they still use my traces to build RL environments to solve problems th",
-      "date": "2026-12-25T15:34:21.000Z"
-    },
-    {
-      "title": "The Grug Brained Developer (2022)",
-      "link": "https://grugbrain.dev/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://grugbrain.dev/ Comments URL: https://news.ycombinator.com/item?id=51049398 Points: 691 # Comments: 212",
-      "date": "2026-12-25T13:35:44.000Z"
-    },
-    {
-      "title": "datasette-sparklines 0.1",
-      "link": "https://simonwillison.net/2026/Dec/25/datasette-sparklines/",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "link": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
       "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-sparklines/releases/tag/0.1\">datasette-sparklines 0.1</a></p> <p>The plugin I built while recording <a href=\"https://simonwillison.net/2026/Dec/25/building-datasette-plugins/\">this video</a>.</p> <p><img alt=\"A table with names of packages and sparklines showing their daily downloads.\" src=\"https://static.simonwillison.ne",
-      "date": "2026-12-25T08:57:27.000Z"
+      "blurb": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone WAY down.</p> <p>It used to be that takin",
+      "date": "2026-12-27T10:05:56.000Z"
+    },
+    {
+      "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+      "link": "https://www.nippon.com/en/articles/-/58275",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://www.nippon.com/en/articles/-/58275 Comments URL: https://news.ycombinator.com/item?id=51072023 Points: 209 # Comments: 139",
+      "date": "2026-12-27T09:16:39.000Z"
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "link": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://epoch.ai/data-insights/laptop-open-models-eci-gap Comments URL: https://news.ycombinator.com/item?id=51062875 Points: 1095 # Comments: 432",
+      "date": "2026-12-26T16:19:19.000Z"
+    },
+    {
+      "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
+      "link": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/ Comments URL: https://news.ycombinator.com/item?id=51057952 Points: 243 # Comments: 72",
+      "date": "2026-12-26T06:07:48.000Z"
     }
   ]
 }
