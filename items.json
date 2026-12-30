@@ -1,93 +1,77 @@
 {
-  "generatedAt": "2026-12-29T15:20:34.918Z",
+  "generatedAt": "2026-12-30T14:38:15.699Z",
   "items": [
     {
-      "title": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
-      "link": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
-      "source": "Hacker News",
+      "title": "Quoting Helen Toner",
+      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "Article URL: https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ Comments URL: https://news.ycombinator.com/item?id=51104011 Points: 297 # Comments: 160",
-      "date": "2026-12-29T14:16:35.000Z"
+      "blurb": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https:/",
+      "date": "2026-12-30T12:44:22.000Z"
     },
     {
-      "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
-      "link": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+      "title": "Beating Neural Nets with Code",
+      "link": "https://trinkle23897.github.io/beating-neural-nets/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html Comments URL: https://news.ycombinator.com/item?id=51102198 Points: 384 # Comments: 212",
-      "date": "2026-12-29T11:37:46.000Z"
+      "blurb": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 191 # Comments: 67",
+      "date": "2026-12-30T06:35:19.000Z"
     },
     {
-      "title": "Anthropic removes Claude feature that silently scanned your devices",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner Comments URL: https://news.ycombinator.com/item?id=51101985 Points: 319 # Comments: 117",
-      "date": "2026-12-29T11:12:53.000Z"
+      "blurb": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 871 # Comments: 340",
+      "date": "2026-12-30T04:39:27.000Z"
     },
     {
-      "title": "OpenRouter for Uncensored Models",
-      "link": "https://openuncensored.com",
+      "title": "Jarvis",
+      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/",
+      "date": "2026-12-30T01:28:11.000Z"
+    },
+    {
+      "title": "Quoting Amos Wenger",
+      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never w",
+      "date": "2026-12-30T01:19:23.000Z"
+    },
+    {
+      "title": "Datasette video advent calendar retrospective",
+      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img src=\"https://static.simonwillison.net/stati",
+      "date": "2026-12-29T20:24:35.000Z"
+    },
+    {
+      "title": "Small, quirky, needy: building language models from scratch [video]",
+      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://openuncensored.com Comments URL: https://news.ycombinator.com/item?id=51097527 Points: 534 # Comments: 184",
-      "date": "2026-12-29T01:30:04.000Z"
+      "blurb": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 288 # Comments: 39",
+      "date": "2026-12-29T16:30:26.000Z"
     },
     {
-      "title": "Removing a fraud prevention test from Claude",
-      "link": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "link": "https://github.com/simeronAI/marlin",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude Comments URL: https://news.ycombinator.com/item?id=51097445 Points: 933 # Comments: 659",
-      "date": "2026-12-29T01:18:53.000Z"
+      "blurb": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 564 # Comments: 141",
+      "date": "2026-12-29T15:45:09.000Z"
     },
     {
-      "title": "Check if Claude Desktop's hidden device check ran on your computer",
-      "link": "https://github.com/LayoutXML/Umber-Finch-check",
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "link": "https://github.com/colombo-77/trapman",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://github.com/LayoutXML/Umber-Finch-check Comments URL: https://news.ycombinator.com/item?id=51093851 Points: 1067 # Comments: 353",
-      "date": "2026-12-28T20:36:56.000Z"
-    },
-    {
-      "title": "Time to DeClaude",
-      "link": "https://de-claude.net/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://de-claude.net/ Comments URL: https://news.ycombinator.com/item?id=51093837 Points: 1916 # Comments: 477",
-      "date": "2026-12-28T20:36:07.000Z"
-    },
-    {
-      "title": "Linux man-pages are no longer maintained due to lack of funding",
-      "link": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/ Comments URL: https://news.ycombinator.com/item?id=51093501 Points: 934 # Comments: 411",
-      "date": "2026-12-28T20:16:25.000Z"
-    },
-    {
-      "title": "What will enter the public domain in 2027?",
-      "link": "https://publicdomainreview.org/features/entering-the-public-domain/2027/",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://publicdomainreview.org/features/entering-the-public-domain/2027/ Comments URL: https://news.ycombinator.com/item?id=51092981 Points: 542 # Comments: 203",
-      "date": "2026-12-28T19:39:32.000Z"
-    },
-    {
-      "title": "Is AI Saving Teachers Time? Here’s How K–12 Districts Can Tell",
-      "link": "https://edtechmagazine.com/k12/article/2026/12/ai-saving-teachers-time-heres-how-k-12-districts-can-tell",
-      "source": "EdTech K-12",
-      "tag": "education",
-      "blurb": "Many K–12 schools are encouraging their teachers to use artificial intelligence for grading, lesson planning and instruction. They often tout the timesaving value of these tools, which can cut out some of the more repetitive tasks such as filling in forms and reviewing instructional materials. “I haven’t talked to one district that says AI hasn’t saved time,” says Michael Berardino, senior researc",
-      "date": "2026-12-28T18:14:52.000Z"
-    },
-    {
-      "title": "Lockfree Programming: A Mental Model",
-      "link": "https://xorvoid.com/lockfree_programming_a_mental_model.html",
-      "source": "Hacker News",
-      "tag": "dev",
-      "blurb": "Article URL: https://xorvoid.com/lockfree_programming_a_mental_model.html Comments URL: https://news.ycombinator.com/item?id=51069475 Points: 194 # Comments: 58",
-      "date": "2026-12-27T02:22:32.000Z"
+      "blurb": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old h",
+      "date": "2026-12-29T11:30:35.000Z"
     }
   ]
 }
