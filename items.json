@@ -1,77 +1,45 @@
 {
-  "generatedAt": "2026-12-30T14:38:15.699Z",
+  "generatedAt": "2026-12-31T14:49:21.326Z",
   "items": [
     {
-      "title": "Quoting Helen Toner",
-      "link": "https://simonwillison.net/2026/Dec/30/helen-toner/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.</p></blockquote> <p class=\"cite\">&mdash; <a href=\"https:/",
-      "date": "2026-12-30T12:44:22.000Z"
-    },
-    {
-      "title": "Beating Neural Nets with Code",
-      "link": "https://trinkle23897.github.io/beating-neural-nets/",
+      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://trinkle23897.github.io/beating-neural-nets/ Comments URL: https://news.ycombinator.com/item?id=51115249 Points: 191 # Comments: 67",
-      "date": "2026-12-30T06:35:19.000Z"
+      "blurb": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 320 # Comments: 354",
+      "date": "2026-12-31T09:16:33.000Z"
     },
     {
-      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
-      "link": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "title": "Claude Sift Beacon Evidence",
+      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://twitter.com/GeorgeLubaretsi/status/2138044288638337072 Comments URL: https://news.ycombinator.com/item?id=51114459 Points: 871 # Comments: 340",
-      "date": "2026-12-30T04:39:27.000Z"
+      "blurb": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 803 # Comments: 301",
+      "date": "2026-12-31T08:50:46.000Z"
     },
     {
-      "title": "Jarvis",
-      "link": "https://simonwillison.net/2026/Dec/30/jarvis/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a href=\"https://simonwillison.net/tags/openai\">openai</a>, <a href=\"https://simonwillison.net/",
-      "date": "2026-12-30T01:28:11.000Z"
-    },
-    {
-      "title": "Quoting Amos Wenger",
-      "link": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated to a new level of agency.</p> <p>I never w",
-      "date": "2026-12-30T01:19:23.000Z"
-    },
-    {
-      "title": "Datasette video advent calendar retrospective",
-      "link": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "source": "Simon Willison",
-      "tag": "dev",
-      "blurb": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img src=\"https://static.simonwillison.net/stati",
-      "date": "2026-12-29T20:24:35.000Z"
-    },
-    {
-      "title": "Small, quirky, needy: building language models from scratch [video]",
-      "link": "https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch",
+      "title": "California outlaws free AI tools that won't tag your pictures",
+      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://media.ccc.de/v/40c3-3594-small-quirky-needy-building-language-models-from-scratch Comments URL: https://news.ycombinator.com/item?id=51106023 Points: 288 # Comments: 39",
-      "date": "2026-12-29T16:30:26.000Z"
+      "blurb": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 158 # Comments: 62",
+      "date": "2026-12-31T08:00:01.000Z"
     },
     {
-      "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
-      "link": "https://github.com/simeronAI/marlin",
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://github.com/simeronAI/marlin Comments URL: https://news.ycombinator.com/item?id=51105330 Points: 564 # Comments: 141",
-      "date": "2026-12-29T15:45:09.000Z"
+      "blurb": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1232 # Comments: 563",
+      "date": "2026-12-30T16:50:14.000Z"
     },
     {
-      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
-      "link": "https://github.com/colombo-77/trapman",
+      "title": "Shrooms.md – recreational drugs for your agent",
+      "link": "https://github.com/xraymemory/shrooms.md",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "So I looked at ARTEX and was shocked. I was thinking, what if I can build an infra world that unravels on the fly for attackers like ARTEX to keep them busy, slow them down and eat up all their tokens. So I built Trapman.Trapman is a very straight forward honeytrap+tarpit+maze. It waits for an attacker to visit and start exploring, then it will give it few bait, some hints of a password with old h",
-      "date": "2026-12-29T11:30:35.000Z"
+      "blurb": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 647 # Comments: 180",
+      "date": "2026-12-30T16:34:35.000Z"
     }
   ]
 }
