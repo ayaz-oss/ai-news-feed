@@ -1,45 +1,69 @@
 {
-  "generatedAt": "2026-12-31T14:49:21.326Z",
+  "generatedAt": "2027-01-01T15:15:43.408Z",
   "items": [
     {
-      "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
-      "link": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+      "title": "localhost has automatic subdomains",
+      "link": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite Comments URL: https://news.ycombinator.com/item?id=51130327 Points: 320 # Comments: 354",
-      "date": "2026-12-31T09:16:33.000Z"
+      "blurb": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 225 # Comments: 50",
+      "date": "2027-01-01T12:46:10.000Z"
     },
     {
-      "title": "Claude Sift Beacon Evidence",
-      "link": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+      "title": "Tell HN: You can't ever change your Anthropic email",
+      "link": "https://news.ycombinator.com/item?id=51145835",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://github.com/DavidBellamy/claude-sift-beacon-evidence Comments URL: https://news.ycombinator.com/item?id=51130170 Points: 803 # Comments: 301",
-      "date": "2026-12-31T08:50:46.000Z"
+      "blurb": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting information sends it to the (now inaccessible) email account. The helpful chatbot just says \"By desi",
+      "date": "2027-01-01T12:02:37.000Z"
     },
     {
-      "title": "California outlaws free AI tools that won't tag your pictures",
-      "link": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-      "source": "Hacker News",
+      "title": "Quoting Ben Collins",
+      "link": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "Article URL: https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging Comments URL: https://news.ycombinator.com/item?id=51129875 Points: 158 # Comments: 62",
-      "date": "2026-12-31T08:00:01.000Z"
+      "blurb": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. </p> <p>A ",
+      "date": "2027-01-01T01:39:12.000Z"
     },
     {
-      "title": "Ladybird is now available for Windows",
-      "link": "https://ladybird.org/posts/windows-alpha/",
-      "source": "Hacker News",
+      "title": "unkernel",
+      "link": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "source": "Simon Willison",
       "tag": "dev",
-      "blurb": "Article URL: https://ladybird.org/posts/windows-alpha/ Comments URL: https://news.ycombinator.com/item?id=51120999 Points: 1232 # Comments: 563",
-      "date": "2026-12-30T16:50:14.000Z"
+      "blurb": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p> unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a href=\"https://h3.dev/\">H3</a>, and <a href=\"https://git",
+      "date": "2026-12-31T23:47:39.000Z"
     },
     {
-      "title": "Shrooms.md – recreational drugs for your agent",
-      "link": "https://github.com/xraymemory/shrooms.md",
+      "title": "Grok 5 and River-1-Base",
+      "link": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "source": "Simon Willison",
+      "tag": "dev",
+      "blurb": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p> <p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a href=\"https://spacexsi.com/legal/terms-of-service/previous-2026-10-1",
+      "date": "2026-12-31T23:33:36.000Z"
+    },
+    {
+      "title": "Ask HN: Good alternatives to Claude?",
+      "link": "https://news.ycombinator.com/item?id=51139409",
       "source": "Hacker News",
       "tag": "dev",
-      "blurb": "Article URL: https://github.com/xraymemory/shrooms.md Comments URL: https://news.ycombinator.com/item?id=51120843 Points: 647 # Comments: 180",
-      "date": "2026-12-30T16:34:35.000Z"
+      "blurb": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent priv",
+      "date": "2026-12-31T22:05:00.000Z"
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "link": "https://river.ai/river-1-base",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "https://x.com/river_ai_inc/status/2138699338805301254 Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 951 # Comments: 245",
+      "date": "2026-12-31T18:35:42.000Z"
+    },
+    {
+      "title": "Nice Plaintext Formats",
+      "link": "https://aartaka.me/plaintext-formats.html",
+      "source": "Hacker News",
+      "tag": "dev",
+      "blurb": "Article URL: https://aartaka.me/plaintext-formats.html Comments URL: https://news.ycombinator.com/item?id=51104900 Points: 159 # Comments: 80",
+      "date": "2026-12-29T15:18:35.000Z"
     }
   ]
 }
